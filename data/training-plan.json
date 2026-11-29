@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan_id": "bologna-half-2027",
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-29",
   "source_memo": "docs/memo-bologna-2027.md",
   "title": "Bologna Half Marathon 2027",
   "race": {
@@ -33,7 +33,7 @@
       "end": "2026-11-29",
       "phase": "Recupero",
       "status": "confirmed",
-      "note": "Settimana eccezionale di recupero post-Verona: due uscite soltanto. Pallavolo il 24 e 27 novembre.",
+      "note": "Settimana post-Verona: corsa 24/11 non svolta, una sola uscita il 29/11 (14.025 km facili, FC 136.5, +118 m).",
       "sessions": [
         {
           "id": "bologna27-w01-s1",
@@ -42,10 +42,8 @@
           "distance_km": "6–7",
           "description": "Facile, solo se la stanchezza generale è diminuita.",
           "guidance": "Sforzo basso; niente accelerazioni.",
-          "status": "confirmed",
-          "scheduled_time_local": "09:00",
-          "scheduled_end_local": "09:50",
-          "schedule_note": "Spostato dal 25 al 24 novembre per meteo; pallavolo prevista la sera. Recupero e sensazioni prevalgono sul programma."
+          "status": "not_completed",
+          "schedule_note": "Non effettuato: impegni e meteo. Appuntamento Outlook cancellato il 29 novembre."
         },
         {
           "id": "bologna27-w01-s2",
@@ -54,9 +52,13 @@
           "distance_km": "10–12",
           "description": "Senza progressioni finali; accorciare se affaticato dalla pallavolo.",
           "guidance": "Sforzo basso, percorso regolare.",
-          "status": "confirmed",
-          "scheduled_time_local": "09:00",
-          "scheduled_end_local": "10:20"
+          "status": "completed",
+          "actual_activity_id": "21164619277",
+          "actual_distance_km": 14.025,
+          "actual_duration_min": 84.72,
+          "actual_avg_hr": 136.5,
+          "actual_elev_gain_m": 118,
+          "schedule_note": "Completato alle 12:08 circa ora locale; 14.025 km, 84.72 min, 136.5 bpm, +118 m. L'utente riferisce sforzo gestibile, nessun fastidio al polpaccio."
         }
       ]
     },
@@ -65,35 +67,42 @@
       "start": "2026-11-30",
       "end": "2026-12-06",
       "phase": "Costruzione",
-      "status": "provisional",
-      "note": "",
+      "status": "confirmed",
+      "note": "Piano concordato 29/11; partita pallavolo giovedì 3 sera. Venerdì soltanto se ben recuperato e dopo sonno adeguato.",
       "sessions": [
         {
           "id": "bologna27-w02-s1",
           "date": "2026-12-01",
           "kind": "Medio controllato",
-          "distance_km": "9",
-          "description": "3×6 minuti a intensità media, 3 minuti facili tra i blocchi.",
+          "distance_km": "8–9",
+          "description": "Riscaldamento, 3×6 min medio controllato a circa 5′45″–5′55″/km con recupero 3 min facile; defaticamento. Se affaticato, 6–7 km solo facili.",
           "guidance": "Riscaldamento e defaticamento compresi.",
-          "status": "provisional"
+          "status": "confirmed",
+          "scheduled_time_local": "12:45",
+          "scheduled_end_local": "13:45"
         },
         {
           "id": "bologna27-w02-s2",
           "date": "2026-12-04",
           "kind": "Facile",
-          "distance_km": "7",
-          "description": "Corsa molto facile.",
-          "guidance": "Sforzo 3–4/10.",
-          "status": "provisional"
+          "distance_km": "5–6",
+          "description": "Corsa molto facile dopo partita di pallavolo serale di giovedì; da saltare se affaticato o sonno insufficiente.",
+          "guidance": "Facile e condizionale; no allunghi.",
+          "status": "confirmed",
+          "scheduled_time_local": "08:45",
+          "scheduled_end_local": "09:25",
+          "schedule_note": "Facoltativa in base al recupero da pallavolo di giovedì 3 dicembre."
         },
         {
           "id": "bologna27-w02-s3",
           "date": "2026-12-06",
           "kind": "Lungo facile",
-          "distance_km": "13",
-          "description": "Regolare e senza accelerazioni.",
+          "distance_km": "12–13",
+          "description": "Lungo facile regolare, nessuna accelerazione finale.",
           "guidance": "Comfort respiratorio.",
-          "status": "provisional"
+          "status": "confirmed",
+          "scheduled_time_local": "09:30",
+          "scheduled_end_local": "10:55"
         }
       ]
     },

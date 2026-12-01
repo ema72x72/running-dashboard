@@ -35,7 +35,7 @@ jobs:
           INTERVALS_API_KEY: ${{ secrets.INTERVALS_API_KEY }}
         run: |
           if [ -z "$INTERVALS_API_KEY" ]; then
-            echo "::notice::Add INTERVALS_API_KEY in repository Actions secrets to enable training sync."
-            exit 0
+            echo "::error::INTERVALS_API_KEY missing. Add it under Settings > Secrets and variables > Actions."
+            exit 1
           fi
           python scripts/sync_intervals.py --apply

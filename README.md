@@ -71,7 +71,7 @@ up in the "Runs" tab with their basic stats (distance, time, heart rate).
   the test workout entered 1 December), and deletes only **future workouts
   created by this integration** when removed from the confirmed plan.
 - `.github/workflows/sync-intervals.yml` runs on changes to the
-  plan and daily at 05:40 UTC. It skips automatically when the API secret
+  plan and daily at 05:40 UTC. It fails visibly if the API secret
   has not been configured.
 - **Setup (once):** In Intervals.icu Settings > Developer Settings, obtain
   your personal API key. In GitHub repository Settings > Secrets and

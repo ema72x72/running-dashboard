@@ -78,10 +78,38 @@
           "distance_km": "8–9",
           "description": "Riscaldamento, 3×6 min medio controllato a circa 5′45″–5′55″/km con recupero 3 min facile; defaticamento. Se affaticato, 6–7 km solo facili.",
           "guidance": "Riscaldamento e defaticamento compresi.",
-          "status": "confirmed",
+          "status": "completed",
           "scheduled_time_local": "12:45",
           "scheduled_end_local": "13:45",
-          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nMain set\n- 6m 5:45-5:55/km Pace\n- 3m 6:30-7:10/km Pace\n- 6m 5:45-5:55/km Pace\n- 3m 6:30-7:10/km Pace\n- 6m 5:45-5:55/km Pace\n\nCooldown\n- 2km 6:10-6:40/km Pace"
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nMain set\n- 6m 5:45-5:55/km Pace\n- 3m 6:30-7:10/km Pace\n- 6m 5:45-5:55/km Pace\n- 3m 6:30-7:10/km Pace\n- 6m 5:45-5:55/km Pace\n\nCooldown\n- 2km 6:10-6:40/km Pace",
+          "actual_activity_id": "21188728346",
+          "actual_distance_km": 8.182,
+          "actual_duration_min": 48.28,
+          "actual_avg_hr": 138.6,
+          "actual_max_hr": 160,
+          "actual_elev_gain_m": 43,
+          "actual_pace_sec_km": 354.1,
+          "actual_intervals_estimated": [
+            {
+              "block": 1,
+              "pace_sec_km": 336,
+              "avg_hr": 136,
+              "net_elevation_m": -6
+            },
+            {
+              "block": 2,
+              "pace_sec_km": 336,
+              "avg_hr": 139,
+              "net_elevation_m": -1
+            },
+            {
+              "block": 3,
+              "pace_sec_km": 335,
+              "avg_hr": 144,
+              "net_elevation_m": 6
+            }
+          ],
+          "schedule_note": "Completato il 1/12 con attività Strava 21188728346, 8.182 km in 48:17; blocchi medio stimati 3×6 min ~5:35–5:36/km. L'utente riferisce sensazione di fatica nulla e ritmo tranquillo. Rispettare recupero dopo volley 3/12 e lungo 6/12."
         },
         {
           "id": "bologna27-w02-s2",

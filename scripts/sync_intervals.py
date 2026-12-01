@@ -32,12 +32,21 @@ def workout_from_session(session):
     if not native:
         return None
     session_id = str(session["id"])
+    local_time = session.get("scheduled_time_local") or ""
+    time_prefix = f"{local_time} | " if local_time else ""
+    length = f"{session['distance_km']} km"
+    minutes = session.get("target_duration_min")
+    if minutes:
+        length += f" | {minutes} min"
+    pace = session.get("target_pace_min_km")
+    if pace:
+        length += f" | {pace}/km"
     return {
         "category": "WORKOUT",
-        "start_date_local": f"{session['date']}T00:00:00",
+        "start_date_local": f"{session['date']}T{local_time or '00:00'}:00",
         "external_id": EXTERNAL_PREFIX + session_id,
         "type": "Run",
-        "name": f"Bologna 2027 - {session['kind']} ({session['distance_km']} km)",
+        "name": f"Bologna 2027 - {time_prefix}{session['kind']} ({length})",
         "description": native,
     }
 
@@ -158,8 +167,16 @@ def sync(plan, today, horizon, apply, key):
         if not isinstance(result, list) or len(result) != len(upsert):
             raise RuntimeError("Intervals.icu returned an unexpected upload result")
         for entry in result:
-            if not (entry.get("workout_doc") or {}).get("steps"):
+            steps = (entry.get("workout_doc") or {}).get("steps") or []
+            if not steps:
                 raise RuntimeError("A workout was uploaded but parsed steps are missing; check Intervals.icu")
+            if not all(step.get("pace") for step in steps):
+                raise RuntimeError("A workout was uploaded without structured pace targets")
+            duration = (entry.get("workout_doc") or {}).get("duration")
+            if not duration:
+                raise RuntimeError("A workout was uploaded without a calculated duration")
+            print(f"Validated structured workout for {str(entry.get('start_date_local', ''))[:10]}:"
+                  f" {len(steps)} steps; {round(duration / 60)} min; pace targets present")
         print(f"Created/updated: {len(upsert)}")
     if stale:
         api_request("PUT", "/bulk-delete", key, stale)

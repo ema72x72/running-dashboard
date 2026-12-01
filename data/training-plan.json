@@ -94,7 +94,9 @@
           "scheduled_time_local": "08:45",
           "scheduled_end_local": "09:25",
           "schedule_note": "Facoltativa in base al recupero da pallavolo di giovedì 3 dicembre.",
-          "intervals_workout": "Facile post-pallavolo\n- 5km 6:10-6:35/km Pace"
+          "intervals_workout": "Facile post-pallavolo: facoltativa, saltare se affaticato o se hai dormito poco.\n- 35m 6:10-6:35/km Pace",
+          "target_duration_min": 35,
+          "target_pace_min_km": "6:10–6:35"
         },
         {
           "id": "bologna27-w02-s3",
@@ -106,7 +108,9 @@
           "status": "confirmed",
           "scheduled_time_local": "09:30",
           "scheduled_end_local": "10:55",
-          "intervals_workout": "Lungo facile\n- 12km 6:05-6:35/km Pace"
+          "intervals_workout": "Lungo facile: regolare, nessuna accelerazione finale.\n- 80m 6:05-6:35/km Pace",
+          "target_duration_min": 80,
+          "target_pace_min_km": "6:05–6:35"
         }
       ]
     },

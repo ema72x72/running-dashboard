@@ -59,3 +59,33 @@ up in the "Runs" tab with their basic stats (distance, time, heart rate).
 - `data/runs.json` — existing Strava sync, read by the training page to show weekly actual distance and *possible* same-day matches (not automatic workout completion).
 - Outlook integration is deliberately not active. Future scheduling should occur only after confirming real appointment times and workout dates.
 
+
+## Garmin fenix 7 workout automation via Intervals.icu
+
+- Source of truth: confirmed sessions in `data/training-plan.json`. A session must
+  have `status: confirmed`, belong to a confirmed week, and include
+  an `intervals_workout` native Intervals.icu structured description.
+- `scripts/sync_intervals.py` publishes the next seven days. It uses
+  stable `external_id` values to update previously published workouts,
+  protects any manually entered running workout on the same day (including
+  the test workout entered 1 December), and deletes only **future workouts
+  created by this integration** when removed from the confirmed plan.
+- `.github/workflows/sync-intervals.yml` runs on changes to the
+  plan and daily at 05:40 UTC. It skips automatically when the API secret
+  has not been configured.
+- **Setup (once):** In Intervals.icu Settings > Developer Settings, obtain
+  your personal API key. In GitHub repository Settings > Secrets and
+  variables > Actions, add a new repository secret named
+  `INTERVALS_API_KEY`. **Do not put the key in this file,
+  the plan, source code, an issue, a commit, or ChatGPT messages.**
+- In GitHub Actions > **Sync confirmed training to Garmin**, choose
+  **Run workflow** to trigger the initial upload. Check the workflow
+  log, then the Intervals.icu calendar, Garmin Connect, and finally
+  synchronize the watch.
+- Test without writing: `python scripts/sync_intervals.py`.
+  The workflow uses `--apply` once the secret is present.
+- The API syncs structured workouts by **date**, not by the planned Outlook
+  time of day; Outlook is still used for appointment times. Garmin normally
+  receives planned sessions within roughly the next seven days.
+- Recovery instructions remain important: the optional Friday run should
+  be skipped after poor sleep or muscle fatigue from Thursday volleyball.

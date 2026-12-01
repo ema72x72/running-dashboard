@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan_id": "bologna-half-2027",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-01",
   "source_memo": "docs/memo-bologna-2027.md",
   "title": "Bologna Half Marathon 2027",
   "race": {
@@ -16,9 +16,10 @@
   "policy": {
     "runs_per_week": 3,
     "optional_fourth": "5–6 km easy only if recovered",
-    "confirmed_horizon": "Only week 1 is currently operational; later weeks require weekly review.",
+    "confirmed_horizon": "Only weeks and sessions with status 'confirmed' are sent to Intervals.icu, within the next 7 days; provisional weeks are never sent.",
     "calendar_integration": false,
-    "activity_matching": "Suggestions only; never automatically mark planned sessions as completed."
+    "activity_matching": "Suggestions only; never automatically mark planned sessions as completed.",
+    "garmin_integration": "GitHub Actions -> Intervals.icu -> Garmin Connect -> fenix 7. Requires INTERVALS_API_KEY repository Actions secret. No API credentials stored in plan."
   },
   "notes": [
     "Respect recovery from Verona and current generalized fatigue.",
@@ -79,7 +80,8 @@
           "guidance": "Riscaldamento e defaticamento compresi.",
           "status": "confirmed",
           "scheduled_time_local": "12:45",
-          "scheduled_end_local": "13:45"
+          "scheduled_end_local": "13:45",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nMain set\n- 6m 5:45-5:55/km Pace\n- 3m 6:30-7:10/km Pace\n- 6m 5:45-5:55/km Pace\n- 3m 6:30-7:10/km Pace\n- 6m 5:45-5:55/km Pace\n\nCooldown\n- 2km 6:10-6:40/km Pace"
         },
         {
           "id": "bologna27-w02-s2",
@@ -91,7 +93,8 @@
           "status": "confirmed",
           "scheduled_time_local": "08:45",
           "scheduled_end_local": "09:25",
-          "schedule_note": "Facoltativa in base al recupero da pallavolo di giovedì 3 dicembre."
+          "schedule_note": "Facoltativa in base al recupero da pallavolo di giovedì 3 dicembre.",
+          "intervals_workout": "Facile post-pallavolo\n- 5km 6:10-6:35/km Pace"
         },
         {
           "id": "bologna27-w02-s3",
@@ -102,7 +105,8 @@
           "guidance": "Comfort respiratorio.",
           "status": "confirmed",
           "scheduled_time_local": "09:30",
-          "scheduled_end_local": "10:55"
+          "scheduled_end_local": "10:55",
+          "intervals_workout": "Lungo facile\n- 12km 6:05-6:35/km Pace"
         }
       ]
     },

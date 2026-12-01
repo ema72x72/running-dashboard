@@ -1,0 +1,41 @@
+name: Sync confirmed training to Garmin
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - data/training-plan.json
+      - scripts/sync_intervals.py
+      - .github/workflows/sync-intervals.yml
+  schedule:
+    - cron: "40 5 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: intervals-workout-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout plan
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Sync confirmed sessions to Intervals.icu
+        env:
+          INTERVALS_API_KEY: ${{ secrets.INTERVALS_API_KEY }}
+        run: |
+          if [ -z "$INTERVALS_API_KEY" ]; then
+            echo "::notice::Add INTERVALS_API_KEY in repository Actions secrets to enable training sync."
+            exit 0
+          fi
+          python scripts/sync_intervals.py --apply

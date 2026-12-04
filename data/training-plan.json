@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan_id": "bologna-half-2027",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-04",
   "source_memo": "docs/memo-bologna-2027.md",
   "title": "Bologna Half Marathon 2027",
   "race": {
@@ -69,7 +69,7 @@
       "end": "2026-12-06",
       "phase": "Costruzione",
       "status": "confirmed",
-      "note": "Piano concordato 29/11; partita pallavolo giovedì 3 sera. Venerdì soltanto se ben recuperato e dopo sonno adeguato.",
+      "note": "Martedi 1 dicembre: medio controllato 8,18 km completato; giovedi 3 pallavolo; venerdi 4 corsa facile non svolta e non recuperata sabato; domenica 6 lungo 12-13 km confermato alle 09:30.",
       "sessions": [
         {
           "id": "bologna27-w02-s1",
@@ -118,10 +118,8 @@
           "distance_km": "5–6",
           "description": "Corsa molto facile dopo partita di pallavolo serale di giovedì; da saltare se affaticato o sonno insufficiente.",
           "guidance": "Facile e condizionale; no allunghi.",
-          "status": "confirmed",
-          "scheduled_time_local": "08:45",
-          "scheduled_end_local": "09:25",
-          "schedule_note": "Facoltativa in base al recupero da pallavolo di giovedì 3 dicembre.",
+          "status": "not_completed",
+          "schedule_note": "Non svolta venerdi 4 dicembre per impossibilita di correre; deciso di NON recuperare sabato 5 dicembre per preservare il lungo di domenica. Outlook: appuntamento eliminato il 4 dicembre.",
           "intervals_workout": "Facile post-pallavolo: facoltativa, saltare se affaticato o se hai dormito poco.\n- 35m 6:10-6:35/km Pace",
           "target_duration_min": 35,
           "target_pace_min_km": "6:10–6:35"

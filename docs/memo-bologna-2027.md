@@ -1,5 +1,5 @@
 # Memo di passaggio — Running: Verona 2026 → Bologna 7 marzo 2027
-Aggiornato: 22 novembre 2026
+Aggiornato: 7 dicembre 2026 (memo originario 22 novembre; appendice operativa in fondo)
 
 ## Scopo
 Documento di continuità per una nuova chat del progetto Running. Non sostituisce i dati originali: consultare il repository GitHub `ema72x72/running-dashboard`, in particolare `data/runs.json` e `data/tracks/<id>.json`, prima di analizzare attività e prescrivere allenamenti. Le tracce possono essere sincronizzate con ritardo.
@@ -50,3 +50,37 @@ Documento fornito: `Piano_mezza_maratona_8_settimane_RG_v3.docx` (ri-allegare ne
 
 ## Prossimo passo
 Nella nuova chat: leggere memo e tracce più recenti; verificare calendario e data della mezza; chiedere disponibilità reale settimanale e definire un ciclo fino al 7 marzo con carichi progressivi, 3 sedute obbligatorie, controlli periodici e revisione in base ai dati. Non fissare ritmi specifici per tutte le settimane senza un test iniziale.
+
+
+---
+
+## Aggiornamento operativo — 7 dicembre 2026
+Fonte: conversazione del progetto Running fino al 7 dicembre 2026. Questa sezione **integra** il memo del 22 novembre; per stato corrente del piano consultare sempre `data/training-plan.json`, per dati attività `data/runs.json` e tracce `data/tracks/<id>.json`.
+
+### Sistema operativo attuale
+
+- Repository e fonte persistente: `ema72x72/running-dashboard`; pagina leggibile: https://ema72x72.github.io/running-dashboard/training.html .
+- Piano di 15 settimane fino alla mezza di Bologna del 7 marzo 2027 in `data/training-plan.json`. Obiettivo **provvisorio** 1h54–1h56 (5'25"–5'30"/km), non ancora revisionato sulla base dei nuovi test. Tre corse/settimana realistiche, facile facoltativa; non "recuperare" automaticamente una seduta saltata.
+- Calendario Outlook personale: orari e appuntamenti delle corse si creano/modificano puntualmente *solo per le sedute confermate*; verificare impegni, trasferimenti e meteo a Bologna. L'integrazione Outlook non e' un'automazione del repository; si opera con il connettore Outlook quando l'utente lo chiede.
+- Garmin **fenix 7**: collegato a Garmin Connect. Account **Intervals.icu** creato e connesso a Garmin; "Upload planned workouts" attivo. **Threshold Pace 5'20"/km** inserito dall'utente, zone di passo lasciate predefinite, valore ancora *provvisorio*, non convalidato come soglia fisiologica.
+- Flusso automatico **GitHub `data/training-plan.json` -> GitHub Actions `.github/workflows/sync-intervals.yml` -> Intervals.icu -> Garmin Connect -> fenix 7**. Script `scripts/sync_intervals.py`, invia solo sedute di settimane confermate con `status: confirmed` e testo strutturato `intervals_workout`, entro circa 7 giorni. Identificatori stabili evitano duplicati; non modificare l'allenamento inserito manualmente per il 1/12. Per la sincronizzazione e' stato creato il secret GitHub Actions **`INTERVALS_API_KEY`**: non trascrivere la chiave nei documenti, nei messaggi o nel repository.
+- L'utente ha verificato sul Garmin la ricezione del primo allenamento strutturato 3x6' del 1/12 e in Intervals.icu la comparsa delle sedute 4/12 e 6/12. Dopo una correzione tecnica, sono arrivati anche **durata, orario e fasce di ritmo**, non soltanto la nota descrittiva. Il workflow GitHub e' stato verificato con esito positivo.
+- Storico attività **2026 importato in Intervals.icu da Garmin** (a settembre il calendario era inizialmente vuoto). Puo' servire per stimare Fitness/CTL, Fatigue/ATL e Form/TSB, *senza* scambiare queste stime di carico per misure diagnostiche di recupero. Quando si confrontano indici, verificare zone e carico di tennis/pallavolo ed evitare duplicazioni Garmin/Strava. Non sostituire i dati GPS e le analisi della dashboard GitHub con gli indici proprietari.
+
+### Allenamenti e decisioni emerse
+
+- **Martedi' 24 novembre 2026**: corsa 6–7 km non eseguita; evento Outlook rimosso; stato `not_completed` nel piano.
+- **Domenica 29 novembre**: 14,025 km, 84,72 min (6'02"/km), FC media 136,5, D+118 m, Strava **21164619277**. L'utente riferisce poca fatica e polpaccio destro tranquillo, nonostante finale in salita. Non interpretare aumento FC come pura deriva cardiaca senza controllare altimetria.
+- **Martedi' 1 dicembre**: corsa strutturata di medio **3 x 6 minuti** completata. Strava **21188728346**: 8,182 km, 48,28 min, FC media 138,6, massima 160, D+43 m, cadenza media 167,2. Blocchi ricostruiti approssimativamente dalla traccia (non dai lap Garmin): ~5'36", 5'36", 5'35"/km; FC media ~136, 139, 144; dislivello netto ~-6, -1, +6 m. L'utente riferisce **nessuna fatica, ritmo piuttosto tranquillo**. Il ritmo tenuto e' stato piu' rapido del previsto (5'45"–5'55") ma su percorso complessivamente in discesa; non dedurre automaticamente da una sola seduta soglia, ritmo gara o miglioramento di PB. Prossimi medi possono verificare la tenuta su intervalli piu' lunghi, su piano.
+- **Giovedi' 3 dicembre**: partita di pallavolo programmata; in una settimana con tennis e partita non programmare corsa lo stesso giovedi'.
+- **Venerdi' 4 dicembre**: corsa facile opzionale 5–6 km **NON svolta** per indisponibilita'; l'utente poteva forse correre sabato 5, ma si e' deciso di **NON recuperarla**, per privilegiare il lungo di domenica. Outlook venerdi' cancellato, piano aggiornato a `not_completed`. Nessuna seduta sabato.
+- **Domenica 6 dicembre**: programmato lungo 12–13 km facili alle 09:30, non compensare la corsa persa. Al controllo di sincronizzazione del 7 dicembre **e' presente** in `data/runs.json` una corsa dello stesso giorno, Strava **21248959760**, di **12,464 km, 70,72 min, FC media 141,7**; ultimo sync osservato 2026-12-06T22:45Z. Questo record NON e' stato ancora analizzato nel merito (tracciato, pendenza, FC) e il piano mostra ancora il lungo come confermato. **Non modificare automaticamente lo stato a "completed" soltanto in base alla coincidenza della data**: la politica del piano richiede una verifica consapevole. In particolare il ritmo medio GPS e' piu' rapido del riferimento facile iniziale: controllare dislivello, sensazioni e intensita' prima di valutare.
+- **Settimana 7–13 dicembre (W3)**: scheda provvisoria 9 km con 2x10' medio, una corsa facile 7 km, un lungo 14–15 km. **Nessuna seduta W3 e' ancora confermata**; non inviare in Garmin o Outlook finche' non sono valutati lungo 6/12, altri carichi e disponibilita'/meteo.
+
+### Regole di continuita'
+
+1. Per analisi di corsa leggere sempre il **tracciato del giorno** (tempi, FC, dislivello positivo e negativo, salita netta dei segmenti) e tenere distinti dati oggettivi, stime e sensazioni dichiarate.
+2. Non cambiare i carichi o i ritmi per entusiasmo su un buon allenamento isolato; specificare *perche'* viene modificato il piano e preservare la continuita' di quanto gia' concordato.
+3. **La sessione facile opzionale e' sacrificabile** se collide con pallavolo, scarso sonno o impegni. Non trasferire i km al giorno prima del lungo.
+4. Prima di inserire sessioni in Outlook e Intervals.icu, verificare disponibilita', situazione muscolare, partita/tennis e meteo orario a Bologna. In GitHub mantenere solo le settimane operative con status confirmed.
+5. Il prossimo passaggio utile e' **analizzare la traccia del 6 dicembre**, raccogliere eventuali sensazioni e successivamente decidere e confermare la settimana 7–13 dicembre. Non assumere che la presenza del file GPS implichi automaticamente allenamento completato secondo il piano.

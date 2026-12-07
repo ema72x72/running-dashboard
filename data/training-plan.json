@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan_id": "bologna-half-2027",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-07",
   "source_memo": "docs/memo-bologna-2027.md",
   "title": "Bologna Half Marathon 2027",
   "race": {
@@ -136,7 +136,8 @@
           "scheduled_end_local": "10:55",
           "intervals_workout": "Lungo facile: regolare, nessuna accelerazione finale.\n- 80m 6:05-6:35/km Pace",
           "target_duration_min": 80,
-          "target_pace_min_km": "6:05–6:35"
+          "target_pace_min_km": "6:05–6:35",
+          "schedule_note": "Nel repository, il 6 dicembre e' presente la corsa Strava 21248959760 (12,464 km, 70,72 min, FC 141,7, D+105 m), coincidente con il lungo previsto; corrispondenza da confermare esplicitamente prima di segnare completato. Tracciato: km 1–4 circa 6'00/km FC 130, km 5–8 circa 5'33/km FC 144, km 9–12 circa 5'25/km FC 151; andamento progressivo rispetto alla prescrizione facile. Sensazioni non ancora raccolte."
         }
       ]
     },
@@ -145,35 +146,52 @@
       "start": "2026-12-07",
       "end": "2026-12-13",
       "phase": "Costruzione",
-      "status": "provisional",
-      "note": "",
+      "status": "confirmed",
+      "note": "Disponibilita esclusivamente lunedi 7, mercoledi 9 a pranzo e sabato 12 prima del treno per Venezia alle 13:01. Domenica 13 riposo; martedi 8 comunione della figlia; giovedi giornata lavorativa impegnativa; venerdi tennis e altri impegni. Dopo 12,464 km del 6 dicembre con progressione marcata, lunedi recupero facoltativo, mercoledi lavoro ridotto 2×8, sabato 13–14 km facili.",
       "sessions": [
         {
           "id": "bologna27-w03-s1",
-          "date": "2026-12-08",
-          "kind": "Medio controllato",
-          "distance_km": "9",
-          "description": "2×10 minuti a intensità media.",
-          "guidance": "Riscaldamento, recupero e defaticamento.",
-          "status": "provisional"
+          "date": "2026-12-07",
+          "kind": "Recupero facile",
+          "distance_km": "4–5",
+          "description": "Corsa di recupero facoltativa il giorno successivo al progressivo del 6 dicembre. Saltare in caso di fatica; niente medio o allunghi.",
+          "guidance": "Molto facile, RPE 2–3/10, indicativamente 6'15''–6'45''/km.",
+          "status": "confirmed",
+          "scheduled_time_local": "12:30",
+          "scheduled_end_local": "13:10",
+          "schedule_note": "Seduta facoltativa. Fare solo se ben recuperato dal 6/12. Nessuna compensazione se saltata.",
+          "intervals_workout": "Recupero facoltativo: SALTA se gambe pesanti dopo 6 dicembre.\n- 35m 6:15-6:45/km Pace",
+          "target_duration_min": 35,
+          "target_pace_min_km": "6:15–6:45"
         },
         {
           "id": "bologna27-w03-s2",
-          "date": "2026-12-11",
-          "kind": "Facile",
-          "distance_km": "7",
-          "description": "Corsa facile.",
-          "guidance": "Sforzo 3–4/10.",
-          "status": "provisional"
+          "date": "2026-12-09",
+          "kind": "Medio controllato",
+          "distance_km": "8–9",
+          "description": "2 km di riscaldamento, 2×8 minuti di medio controllato a circa 5'40''–5'50''/km, 3 minuti di corsa lenta tra i blocchi e defaticamento fino a 8–9 km.",
+          "guidance": "RPE ~6/10, ritmo regolare, nessuna forzatura. Ridotto da 2×10 minuti considerando il progressivo del 6/12.",
+          "status": "confirmed",
+          "scheduled_time_local": "12:45",
+          "scheduled_end_local": "13:45",
+          "schedule_note": "Outlook verificato: impegno precedente fino alle 12:15 e successivo alle 15:30; 30 minuti dal precedente e margine di recupero dopo la corsa.",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nMain set\n- 8m 5:40-5:50/km Pace\n- 3m 6:30-7:10/km Pace\n- 8m 5:40-5:50/km Pace\n\nCooldown\n- 3km 6:10-6:40/km Pace",
+          "target_pace_min_km": "5:40–5:50"
         },
         {
           "id": "bologna27-w03-s3",
-          "date": "2026-12-13",
+          "date": "2026-12-12",
           "kind": "Lungo facile",
-          "distance_km": "14–15",
-          "description": "Fondo facile.",
-          "guidance": "Nessuna progressione obbligatoria.",
-          "status": "provisional"
+          "distance_km": "13–14",
+          "description": "Lungo 13–14 km facili su terreno regolare, senza progressione; sforzo conversazionale. Termine entro le 10:00 per treno Venezia alle 13:01.",
+          "guidance": "RPE 3–4/10, 6'05''–6'35''/km indicativo, nessuna accelerazione finale.",
+          "status": "confirmed",
+          "scheduled_time_local": "08:30",
+          "scheduled_end_local": "10:00",
+          "schedule_note": "Spostato dalla domenica al sabato per Venezia; domenica riposo. Verificare meteo venerdi'.",
+          "intervals_workout": "Lungo facile, nessuna progressione finale.\n- 85m 6:05-6:35/km Pace",
+          "target_duration_min": 85,
+          "target_pace_min_km": "6:05–6:35"
         }
       ]
     },

@@ -84,3 +84,20 @@ Fonte: conversazione del progetto Running fino al 7 dicembre 2026. Questa sezion
 3. **La sessione facile opzionale e' sacrificabile** se collide con pallavolo, scarso sonno o impegni. Non trasferire i km al giorno prima del lungo.
 4. Prima di inserire sessioni in Outlook e Intervals.icu, verificare disponibilita', situazione muscolare, partita/tennis e meteo orario a Bologna. In GitHub mantenere solo le settimane operative con status confirmed.
 5. Il prossimo passaggio utile e' **analizzare la traccia del 6 dicembre**, raccogliere eventuali sensazioni e successivamente decidere e confermare la settimana 7–13 dicembre. Non assumere che la presenza del file GPS implichi automaticamente allenamento completato secondo il piano.
+
+
+### Rettifica interpretativa del percorso del 6 dicembre (7 dicembre 2026)
+
+Il 7 dicembre l'utente ha chiarito che il 6/12 **non cercava intenzionalmente una progressione**, ma un buon ritmo; nella seconda parte ha percorso il **giro interno dei Giardini Margherita** e poi un tratto piu' piano/regolare. La precedente lettura "progressivo" dei parziali era incompleta perche' non aveva confrontato in dettaglio geometria GPS, altitudine e ripetizione del circuito.
+
+Rianalisi della traccia `data/tracks/21248959760.json` (confini dei segmenti approssimati sulle distanze GPS):
+- Km 0–3: passo ~6'02"/km, FC media ~128 bpm, salita cumulata +49 m, variazione netta -18 m (inizio piu' irregolare).
+- Km 3–6: ~5'41"/km, FC ~141, salita +23 m, net -17 m.
+- Km 6–11: ~5'28"/km, FC ~149, salita +46 m, variazione netta **-6 m in 5 km**: tratto piu' regolare/ondulato, non una lunga discesa continua.
+- Km 9–11: ~5'26"/km, FC media ~151, salita +17 m, variazione netta -4 m. I punti GPS a circa 9, 10 e 11 km sono quasi coincidenti nell'area dei Giardini: **circuito ripetuto di ~1 km**, visibile da geometria delle coordinate.
+- Km 11–12: ~5'21"/km, FC ~154, salita +15 m, variazione netta +10 m: il tratto di ritorno non e' interamente in discesa ne' perfettamente piatto.
+- Chiusura ultimi ~460 m: rallentamento finale ~6'18"/km.
+
+**Interpretazione corretta**: passo mediamente crescente nei dati, ma non equivale a una progressione volontaria di intensita'; la parte a percorso piu' regolare ha contribuito al miglioramento del passo rispetto ai primi km. Non si puo' quantificare la quota esatta della differenza dovuta al terreno da questi dati, ne' attribuire la salita FC interamente a deriva cardiaca. La testimonianza dell'utente va considerata insieme alla traccia.
+
+**Requisito metodologico richiesto dall'utente, importante per tutte le analisi successive**: *prima* di interpretare i parziali, esaminare sempre GPS e quote, riconoscere cambi di circuito (perimetro/interno), tratti pianeggianti, salite e discese, e distinguere variazioni di percorso da variazioni di intensita'. Non chiedere all'utente di ricostruire aspetti osservabili direttamente dal tracciato. Chiedere invece sensazioni e motivazioni quando non inferibili dai sensori. Nessuna modifica automatica del programma settimanale sulla base di questa sola rettifica.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan_id": "bologna-half-2027",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-09",
   "source_memo": "docs/memo-bologna-2027.md",
   "title": "Bologna Half Marathon 2027",
   "race": {
@@ -171,12 +171,40 @@
           "distance_km": "8–9",
           "description": "2 km di riscaldamento, 2×8 minuti di medio controllato a circa 5'40''–5'50''/km, 3 minuti di corsa lenta tra i blocchi e defaticamento fino a 8–9 km.",
           "guidance": "RPE ~6/10, ritmo regolare, nessuna forzatura. Ridotto da 2×10 minuti considerando il progressivo del 6/12.",
-          "status": "confirmed",
+          "status": "completed",
           "scheduled_time_local": "12:45",
           "scheduled_end_local": "13:45",
-          "schedule_note": "Outlook verificato: impegno precedente fino alle 12:15 e successivo alle 15:30; 30 minuti dal precedente e margine di recupero dopo la corsa.",
+          "schedule_note": "Completato il 09/12 (Strava 21285743607). 8.556 km in 49:58, FC media 141.2, FC max 157, D+ Strava 62 m. Lap stimati da traccia dopo 2 km warmup: 8min @5:36/km FC 143, recupero 3min @6:12/km FC 135, secondo 8min @5:29/km FC 148. Entrambi i medi nel circuito dei Giardini con dislivello netto quasi nullo, circa +15 e +17 m cumulativi. Defaticamento 3.18 km @5:55/km FC 146: troppo sostenuto rispetto al target easy; non alzare il ritmo del lungo di sabato. Sensazioni/RPE non ancora riferiti.",
           "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nMain set\n- 8m 5:40-5:50/km Pace\n- 3m 6:30-7:10/km Pace\n- 8m 5:40-5:50/km Pace\n\nCooldown\n- 3km 6:10-6:40/km Pace",
-          "target_pace_min_km": "5:40–5:50"
+          "target_pace_min_km": "5:40–5:50",
+          "actual_activity_id": "21285743607",
+          "actual_distance_km": 8.556,
+          "actual_duration_min": 49.97,
+          "actual_avg_hr": 141.2,
+          "actual_max_hr": 157,
+          "actual_elev_gain_m": 62,
+          "actual_avg_cadence_spm": 169.2,
+          "actual_pace_sec_km": 350.4,
+          "actual_intervals_estimated": [
+            {
+              "block": 1,
+              "duration_min": 8,
+              "distance_km": 1.427,
+              "pace_sec_km": 336.4,
+              "avg_hr": 143.3,
+              "elevation_gain_m": 15.4,
+              "net_elevation_m": -0.8
+            },
+            {
+              "block": 2,
+              "duration_min": 8,
+              "distance_km": 1.461,
+              "pace_sec_km": 328.5,
+              "avg_hr": 148.4,
+              "elevation_gain_m": 16.6,
+              "net_elevation_m": -0.6
+            }
+          ]
         },
         {
           "id": "bologna27-w03-s3",

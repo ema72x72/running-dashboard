@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan_id": "bologna-half-2027",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-14",
   "source_memo": "docs/memo-bologna-2027.md",
   "title": "Bologna Half Marathon 2027",
   "race": {
@@ -147,7 +147,7 @@
       "end": "2026-12-13",
       "phase": "Costruzione",
       "status": "confirmed",
-      "note": "Disponibilita esclusivamente lunedi 7, mercoledi 9 a pranzo e sabato 12 prima del treno per Venezia alle 13:01. Domenica 13 riposo; martedi 8 comunione della figlia; giovedi giornata lavorativa impegnativa; venerdi tennis e altri impegni. Dopo 12,464 km del 6 dicembre con progressione marcata, lunedi recupero facoltativo, mercoledi lavoro ridotto 2×8, sabato 13–14 km facili.",
+      "note": "Corse svolte mercoledi 9 (8.556 km) e sabato 12 (10.723 km), domenica 13 riposo. Corsa di recupero facoltativa 7 dicembre non svolta.",
       "sessions": [
         {
           "id": "bologna27-w03-s1",
@@ -156,10 +156,10 @@
           "distance_km": "4–5",
           "description": "Corsa di recupero facoltativa il giorno successivo al progressivo del 6 dicembre. Saltare in caso di fatica; niente medio o allunghi.",
           "guidance": "Molto facile, RPE 2–3/10, indicativamente 6'15''–6'45''/km.",
-          "status": "confirmed",
+          "status": "not_completed",
           "scheduled_time_local": "12:30",
           "scheduled_end_local": "13:10",
-          "schedule_note": "Seduta facoltativa. Fare solo se ben recuperato dal 6/12. Nessuna compensazione se saltata.",
+          "schedule_note": "Recupero facoltativo lunedi 7 dicembre non svolto: utente conferma di aver corso soltanto mercoledi 9 e sabato 12.",
           "intervals_workout": "Recupero facoltativo: SALTA se gambe pesanti dopo 6 dicembre.\n- 35m 6:15-6:45/km Pace",
           "target_duration_min": 35,
           "target_pace_min_km": "6:15–6:45"
@@ -213,13 +213,20 @@
           "distance_km": "13–14",
           "description": "Lungo 13–14 km facili su terreno regolare, senza progressione; sforzo conversazionale. Termine entro le 10:00 per treno Venezia alle 13:01.",
           "guidance": "RPE 3–4/10, 6'05''–6'35''/km indicativo, nessuna accelerazione finale.",
-          "status": "confirmed",
+          "status": "completed",
           "scheduled_time_local": "08:30",
           "scheduled_end_local": "10:00",
-          "schedule_note": "Spostato dalla domenica al sabato per Venezia; domenica riposo. Verificare meteo venerdi'.",
+          "schedule_note": "12 dicembre corsa effettuata: 10.723 km in 1h03m44s, 5:57/km, FC media 131.5 bpm, D+ Strava 47 m, Strava 21316245380. GPS: prima meta mediamente in discesa, seconda piu ondulata. Distanza inferiore a 13-14 km programmati: non compensare.",
           "intervals_workout": "Lungo facile, nessuna progressione finale.\n- 85m 6:05-6:35/km Pace",
           "target_duration_min": 85,
-          "target_pace_min_km": "6:05–6:35"
+          "target_pace_min_km": "6:05–6:35",
+          "actual_activity_id": "21316245380",
+          "actual_distance_km": 10.723,
+          "actual_duration_min": 63.73,
+          "actual_avg_hr": 131.5,
+          "actual_max_hr": 153,
+          "actual_elev_gain_m": 47,
+          "actual_pace_sec_km": 356.6
         }
       ]
     },
@@ -228,35 +235,52 @@
       "start": "2026-12-14",
       "end": "2026-12-20",
       "phase": "Scarico",
-      "status": "provisional",
-      "note": "",
+      "status": "confirmed",
+      "note": "Scarico 14-20 dicembre. Pallavolo lunedi 14 ore 21-23, martedi riposo. Medio mercoledi 16 ore 12:45. Tennis giovedi 17 07:30, facile facoltativo venerdi 18 ore 08:45 (saltare per fatica o maltempo), tennis sabato 19 08:30, lungo facile domenica 20 ore 09:30. Tre appuntamenti Outlook gia inseriti. Nessun recupero di km saltati.",
       "sessions": [
         {
           "id": "bologna27-w04-s1",
-          "date": "2026-12-15",
-          "kind": "Medio controllato",
+          "date": "2026-12-16",
+          "kind": "Medio continuo controllato",
           "distance_km": "8",
-          "description": "20 minuti di medio a intensità controllata.",
-          "guidance": "Nessuna forzatura.",
-          "status": "provisional"
+          "description": "2 km riscaldamento facile, 20 minuti continui a 5:45-5:55/km in controllo, circa 2.5 km defaticamento facile. Se affaticato da pallavolo lunedi sera: 6-7 km solo facili.",
+          "guidance": "RPE 5-6/10, percorso il piu regolare possibile, niente accelerazioni.",
+          "status": "confirmed",
+          "scheduled_time_local": "12:45",
+          "scheduled_end_local": "13:40",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nMain set\n- 20m 5:45-5:55/km Pace\n\nCooldown\n- 2.5km 6:15-6:45/km Pace",
+          "target_pace_min_km": "5:45–5:55",
+          "schedule_note": "Mercoledi pranzo; pallavolo lunedi 14 sera, martedi recupero."
         },
         {
           "id": "bologna27-w04-s2",
           "date": "2026-12-18",
-          "kind": "Facile",
-          "distance_km": "6",
-          "description": "Corsa facile.",
-          "guidance": "Recupero.",
-          "status": "provisional"
+          "kind": "Facile facoltativa",
+          "distance_km": "5–6",
+          "description": "Corsa facile dopo tennis di giovedi; solo se ben recuperato e meteo accettabile, non recuperare se salta.",
+          "guidance": "RPE 3/10, ritmo 6:10-6:40/km indicativo; nessuna accelerazione.",
+          "status": "confirmed",
+          "scheduled_time_local": "08:45",
+          "scheduled_end_local": "09:25",
+          "intervals_workout": "Facoltativa: saltare se affaticato o meteo sfavorevole.\n- 35m 6:10-6:40/km Pace",
+          "target_duration_min": 35,
+          "target_pace_min_km": "6:10–6:40",
+          "schedule_note": "Venerdi 18 08:45, pioggia possibile, tennis giovedi; primo incontro Outlook 11:00."
         },
         {
           "id": "bologna27-w04-s3",
           "date": "2026-12-20",
-          "kind": "Lungo facile",
-          "distance_km": "12",
-          "description": "Lungo ridotto.",
-          "guidance": "Ritmo conversazionale.",
-          "status": "provisional"
+          "kind": "Lungo facile di scarico",
+          "distance_km": "11–12",
+          "description": "11-12 km facili conversazionali; nessuna progressione finale. Preferire terreno regolare.",
+          "guidance": "RPE 3-4/10, 6:05-6:35/km indicativo; meteo da ricontrollare, tennis sabato.",
+          "status": "confirmed",
+          "scheduled_time_local": "09:30",
+          "scheduled_end_local": "10:55",
+          "intervals_workout": "Lungo facile di scarico, nessuna progressione finale.\n- 75m 6:05-6:35/km Pace",
+          "target_duration_min": 75,
+          "target_pace_min_km": "6:05–6:35",
+          "schedule_note": "Domenica mattina libera in Outlook; verificare meteo sabato. Dopo tennis sabato 19."
         }
       ]
     },

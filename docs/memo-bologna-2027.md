@@ -101,3 +101,36 @@ Rianalisi della traccia `data/tracks/21248959760.json` (confini dei segmenti app
 **Interpretazione corretta**: passo mediamente crescente nei dati, ma non equivale a una progressione volontaria di intensita'; la parte a percorso piu' regolare ha contribuito al miglioramento del passo rispetto ai primi km. Non si puo' quantificare la quota esatta della differenza dovuta al terreno da questi dati, ne' attribuire la salita FC interamente a deriva cardiaca. La testimonianza dell'utente va considerata insieme alla traccia.
 
 **Requisito metodologico richiesto dall'utente, importante per tutte le analisi successive**: *prima* di interpretare i parziali, esaminare sempre GPS e quote, riconoscere cambi di circuito (perimetro/interno), tratti pianeggianti, salite e discese, e distinguere variazioni di percorso da variazioni di intensita'. Non chiedere all'utente di ricostruire aspetti osservabili direttamente dal tracciato. Chiedere invece sensazioni e motivazioni quando non inferibili dai sensori. Nessuna modifica automatica del programma settimanale sulla base di questa sola rettifica.
+
+
+---
+
+## Revisione strategica approvata — 16 dicembre 2026
+
+**Decisione dell'utente:** adottare dal 21 dicembre un piano più ambizioso di tre corse/settimana fino alla mezza maratona di Bologna del 7 marzo 2027, ispirato agli allenamenti specifici del documento caricato `Piano_mezza_maratona_8_settimane_RG_v3.docx` e ai programmi per corridori esperti con tre sedute (FIRST/Furman, Hal Higdon HM3). Non copiare le quattro uscite/372 km in otto settimane dell'amico; preservare qualità, fondo facile, lungo specifico, eliminando una corsa di recupero.
+
+**Motivazione:** il 16/12 l'utente ha svolto 8,381 km (Strava 21366828346), con circa 20 minuti continui a ~5:10/km, FC media del blocco ~149 e RPE dichiarato **8/10**; il piano precedente con tempo run a 5:45–5:55 era percepito troppo facile. RPE 8 significa che 5:10/km non è il ritmo abituale per lunghi tempo run. L'utente ha completato quattro mezze nel 2026 e già settimane da 40–48 km (es. 31 ago–6 set ~46 km, 26 ott–1 nov ~48 km), ma a dicembre gli ultimi due microcicli si sono attestati su ~20 km: rialzare i volumi progressivamente senza forzare.
+
+**Nuovo ritmo gara di lavoro, NON garantito:** 5:20–5:25/km (1h52m30s–1h54m15s circa). Verificare su 7 km continui a metà gennaio e su lungo 19 km con 8 km a ritmo gara il 21 febbraio, interpretando GPS, dislivello e recupero; non promettere la prestazione.
+
+**Progressione approvata, data delle settimane, volume e seduta chiave:**
+
+| Settimana | Volume previsto | Qualità | Lungo |
+|---|---:|---|---|
+| 21–27 dic | 30 km | 9 km, di cui 5 continui a RG+5–10 s/km | 14 km facili |
+| 28 dic–3 gen | 34 km | 10 km, di cui 6 continui a RG+5 s/km | 16 km facili |
+| 4–10 gen | 30 km | 9 km con 5 km controllati (scarico) | 14 km facili |
+| 11–17 gen | 36 km | 11 km con 7 km continui specifici | 17 km, finali 4 moderati se recuperato |
+| 18–24 gen | 38 km | 12 km, con 4×2 km circa RG | 18 km facili |
+| 25–31 gen | 37 km | 10 km con 5 km moderati | 18 km con 6 km a RG |
+| 1–7 feb | 32 km | 10 km con 6 km moderati (scarico) | 15 km facili |
+| 8–14 feb | 40 km | 14 km: 2×5 km a RG, con 1 km jogging tra i blocchi | 18 km facili |
+| 15–21 feb | 37 km | 10 km con richiamo leggero | 19 km: 9 facili + 8 a RG + 2 facili |
+| 22–28 feb | 28 km | 8 km con 3×1 km a RG | 14 km facili |
+| 1–7 mar | ~31 km inclusa gara, con seduta opzionale | 6 km leggero, 4 km opzionali | GARA 21,0975 km |
+
+**Gestione operativa:** tutto il blocco strategico è approvato e scritto nel file `data/training-plan.json`; soltanto la settimana imminente (21–27 dicembre) è marcata `confirmed` e crea workout su Intervals.icu/Garmin nei prossimi sette giorni. Le settimane successive restano `provisional` *per date, meteo, eventuali impegni e adattamento ai carichi*, non perché la progressione sia stata rifiutata. Spostare le sessioni operative previo controllo Outlook; non mettere appuntamenti lontani in calendario su orari ancora incerti. Per il 21–27 dicembre confermati: martedì 22 ore 12:45 tempo run 9 km (5 km continui 5:25–5:35), giovedì 24 ore 09:00 7 km facili (per non correre il giorno di Natale), domenica 27 ore 09:30 14 km facili. Verificare meteo e impegni imprevisti.
+
+**Principio di durability:** costruire tenuta attraverso tempo run progressivamente prolungati (5→6→7→8–10 km specifici), lunghi aerobici da 14→18 km e lunghi con ritmi specifici *quando già affaticati* (18 km con 6 RG, 19 km con 8 RG). Non equiparare FC durante brevi ripetute con capacità di sostenere RG per 21 km. Alternare settimane in cui qualità domina e settimane in cui il lungo è specifico. Contare pallavolo e tennis come carico muscolare: tre corse non sempre realizzabili, nessun recupero di km saltati; la facile è la seduta più sacrificabile.
+
+**Nota tecnica sul documento dell'amico:** il testo originale ha 4 sedute (qualità martedì, recupero mercoledì, fondo lento giovedì, lungo specifico nel weekend) e include tempo run continuo 9 km, 2×5 km e lungo 19 km con 9+8RG+2; trasferiamo la struttura e non il volume integrale di 372 km.

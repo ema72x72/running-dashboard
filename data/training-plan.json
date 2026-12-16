@@ -9,23 +9,28 @@
     "distance_km": 21.0975
   },
   "goal": {
-    "time_range": "1h54′–1h56′",
-    "pace_range": "5′25″–5′30″/km",
-    "status": "provisional"
+    "time_range": "1h52′30″–1h54′15″",
+    "pace_range": "5′20″–5′25″/km",
+    "status": "provisional",
+    "validation": "Obiettivo ambizioso da verificare con 7 km continui a metà gennaio e lungo 19 km con 8 km a RG a febbraio; non è una previsione."
   },
   "policy": {
     "runs_per_week": 3,
     "optional_fourth": "5–6 km easy only if recovered",
-    "confirmed_horizon": "Only weeks and sessions with status 'confirmed' are sent to Intervals.icu, within the next 7 days; provisional weeks are never sent.",
-    "calendar_integration": false,
+    "confirmed_horizon": "Il programma di 11 settimane e approvato a livello strategico; solo le sessioni con week.status='confirmed' e session.status='confirmed' sono inviate a Intervals.icu entro 7 giorni. Le altre sono provisional in attesa di check agenda/meteo/recupero.",
+    "calendar_integration": "Outlook aggiornata manualmente per le settimane operative concordate. Per le settimane future la dashboard contiene il programma approvato ma orari e date sono indicativi; nessuna creazione automatica di appuntamenti lontani.",
     "activity_matching": "Suggestions only; never automatically mark planned sessions as completed.",
     "garmin_integration": "GitHub Actions -> Intervals.icu -> Garmin Connect -> fenix 7. Requires INTERVALS_API_KEY repository Actions secret. No API credentials stored in plan."
   },
   "notes": [
-    "Respect recovery from Verona and current generalized fatigue.",
-    "Tennis normally Thursday; Friday volleyball may require skipping the easy run.",
-    "Future dates and target paces are provisional. Weekly workload and sessions will be revised after run analysis.",
-    "For >90 minute long runs, practise fueling and hydration."
+    "Dal 21/12/2026 piano di tre corse specifiche ispirato al documento 'Piano_mezza_maratona_8_settimane_RG_v3.docx' e ai programmi FIRST/Higdon HM3: tempo run continui più lunghi, fondo facile, lungo alternato aerobico/specifico.",
+    "Progressione approvata dell'utente su 11 settimane (21/12–07/03); piano completo aggiornato, ma soltanto le sedute del prossimo periodo operativo sono marcate confirmed e inviate a Intervals.icu/Garmin nei prossimi 7 giorni.",
+    "Ritmo gara 5:20-5:25/km provvisorio: non dedurlo dai 20 min a 5:10/km del 16/12 (RPE dichiarato 8/10); verificare su fondo regolare e dopo fatica.",
+    "Carico massimo pianificato 40 km/settimana (3 corse); storico 2026 ha già settimane da 40–48 km ma le ultime settimane di dicembre sono ~20–25 km. Aumenti condizionati a completamento e recupero, non recuperare i km mancati.",
+    "Durante settimane con tempo run impegnativo o lungo specifico, l'altra seduta importante va ridotta. Tennis/pallavolo sono carico neuromuscolare aggiuntivo; corsa facile da omettere se necessario.",
+    "Verificare sempre geometria GPS, altitudine e RPE; la deriva altimetrica è possibile sui giri ripetuti dei Giardini Margherita.",
+    "Per allenamenti >90 minuti allenare acqua/carboidrati; nei lunghi specifici verificare strategia rifornimento.",
+    "Le sessioni W6–W15 sono il programma di riferimento approvato, ma date, orari e ritmi restano da confermare in base a Outlook e meteo. Non inviarle prematuramente al Garmin."
   ],
   "weeks": [
     {
@@ -309,112 +314,133 @@
       "number": 5,
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "phase": "Costruzione",
-      "status": "provisional",
-      "note": "",
+      "phase": "Costruzione specifica",
+      "status": "confirmed",
+      "note": "PRIMA SETTIMANA OPERATIVA. Martedì tempo run 5 km continuo; giovedì facile (vigilia di Natale, calendario libero), domenica 14 km facile. Il 25 dicembre non è programmata corsa. Meteo lungo termine ancora incerto; adeguare se necessario. Dopo 20 minuti a 5:10/km RPE 8 il 16/12, 5 km a 5:25-5:35 è allenamento specifico, non prova massimale.",
       "sessions": [
         {
           "id": "bologna27-w05-s1",
           "date": "2026-12-22",
-          "kind": "Medio controllato",
+          "kind": "Tempo run continuo 5 km",
           "distance_km": "9",
-          "description": "3×10 minuti di medio controllato.",
-          "guidance": "Recuperi facili.",
-          "status": "provisional"
+          "description": "2 km riscaldamento + 5 km continui a 5:25-5:35/km (RPE 6-7) + 2 km defaticamento.",
+          "guidance": "Qualità programmata, RPE e recupero prima del ritmo.",
+          "status": "confirmed",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nTempo\n- 5km 5:25-5:35/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace",
+          "scheduled_time_local": "12:45",
+          "scheduled_end_local": "13:50"
         },
         {
           "id": "bologna27-w05-s2",
-          "date": "2026-12-25",
-          "kind": "Facile",
-          "distance_km": "8",
-          "description": "Corsa facile.",
-          "guidance": "Sforzo 3–4/10.",
-          "status": "provisional"
+          "date": "2026-12-24",
+          "kind": "Fondo facile",
+          "distance_km": "7",
+          "description": "7 km facili conversazionali, senza allunghi. Spostata al 24 dicembre per evitare Natale.",
+          "guidance": "Sforzo conversazionale, sacrificabile se impegni/affaticamento.",
+          "status": "confirmed",
+          "intervals_workout": "Fondo facile, sforzo conversazionale.\n- 7km 6:05-6:40/km Pace",
+          "scheduled_time_local": "09:00",
+          "scheduled_end_local": "09:50"
         },
         {
           "id": "bologna27-w05-s3",
           "date": "2026-12-27",
-          "kind": "Lungo facile",
-          "distance_km": "15",
-          "description": "Resistenza aerobica.",
-          "guidance": "Rifornimento se necessario.",
-          "status": "provisional"
+          "kind": "Lungo aerobico",
+          "distance_km": "14",
+          "description": "14 km facili, senza progressione; regolarità di sforzo.",
+          "guidance": "Controllare HR, dislivello, sensazioni e nutrizione; rispettare la struttura.",
+          "status": "confirmed",
+          "intervals_workout": "Lungo aerobico senza progressione.\n- 14km 6:05-6:40/km Pace",
+          "scheduled_time_local": "09:30",
+          "scheduled_end_local": "11:05"
         }
-      ]
+      ],
+      "target_total_km": 30,
+      "plan_approved": true
     },
     {
       "number": 6,
       "start": "2026-12-28",
       "end": "2027-01-03",
-      "phase": "Costruzione",
+      "phase": "Costruzione specifica",
       "status": "provisional",
-      "note": "",
+      "note": "Progressione specifica approvata dall'utente il 16 dicembre 2026: 34 km su 3 sedute. Struttura indicativa, non orari confermati; aggiornare con Outlook, meteo e recupero prima dell'esecuzione.",
       "sessions": [
         {
           "id": "bologna27-w06-s1",
           "date": "2026-12-29",
-          "kind": "Medio controllato",
+          "kind": "Tempo run continuo 6 km",
           "distance_km": "10",
-          "description": "30–35 minuti complessivi a intensità media.",
-          "guidance": "Continuo o frazionato secondo recupero.",
-          "status": "provisional"
+          "description": "2 km riscaldamento + 6 km continui a 5:25-5:30/km + 2 km defaticamento.",
+          "guidance": "Qualità programmata, RPE e recupero prima del ritmo.",
+          "status": "provisional",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nTempo\n- 6km 5:25-5:30/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace"
         },
         {
           "id": "bologna27-w06-s2",
           "date": "2027-01-01",
-          "kind": "Facile",
+          "kind": "Fondo facile",
           "distance_km": "8",
-          "description": "Corsa facile.",
-          "guidance": "Sforzo 3–4/10.",
-          "status": "provisional"
+          "description": "8 km facili. 1 gennaio è soltanto una data indicativa: verificare disponibilità durante le festività.",
+          "guidance": "Sforzo conversazionale, sacrificabile se impegni/affaticamento.",
+          "status": "provisional",
+          "intervals_workout": "Facile.\n- 8km 6:05-6:40/km Pace"
         },
         {
           "id": "bologna27-w06-s3",
           "date": "2027-01-03",
-          "kind": "Lungo progressivo",
+          "kind": "Lungo aerobico",
           "distance_km": "16",
-          "description": "Ultimi 3 km gradualmente più veloci, senza raggiungere lo sforzo gara.",
-          "guidance": "Non forzare in salita.",
-          "status": "provisional"
+          "description": "16 km facili, senza tratto specifico.",
+          "guidance": "Controllare HR, dislivello, sensazioni e nutrizione; rispettare la struttura.",
+          "status": "provisional",
+          "intervals_workout": "Lungo aerobico, senza progressione.\n- 16km 6:05-6:40/km Pace"
         }
-      ]
+      ],
+      "target_total_km": 34,
+      "plan_approved": true
     },
     {
       "number": 7,
       "start": "2027-01-04",
       "end": "2027-01-10",
-      "phase": "Test / scarico",
+      "phase": "Scarico e controllo",
       "status": "provisional",
-      "note": "",
+      "note": "Progressione specifica approvata dall'utente il 16 dicembre 2026: 30 km su 3 sedute. Struttura indicativa, non orari confermati; aggiornare con Outlook, meteo e recupero prima dell'esecuzione.",
       "sessions": [
         {
           "id": "bologna27-w07-s1",
           "date": "2027-01-05",
-          "kind": "Test controllato",
+          "kind": "Medio controllato 5 km",
           "distance_km": "9",
-          "description": "Test di efficienza a ritmo costante, dopo riscaldamento.",
-          "guidance": "Confrontare FC, passo, quota, meteo e RPE.",
-          "status": "provisional"
+          "description": "2 km riscaldamento + 5 km a ritmo controllato e ripetibile, RPE 6, senza spingere + 2 km defaticamento; verificare FC e percorso.",
+          "guidance": "Qualità programmata, RPE e recupero prima del ritmo.",
+          "status": "provisional",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nControlled\n- 5km 5:30-5:40/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace"
         },
         {
           "id": "bologna27-w07-s2",
           "date": "2027-01-08",
-          "kind": "Facile",
+          "kind": "Fondo facile",
           "distance_km": "7",
-          "description": "Corsa facile.",
-          "guidance": "Recupero.",
-          "status": "provisional"
+          "description": "7 km facili.",
+          "guidance": "Sforzo conversazionale, sacrificabile se impegni/affaticamento.",
+          "status": "provisional",
+          "intervals_workout": "Facile.\n- 7km 6:10-6:40/km Pace"
         },
         {
           "id": "bologna27-w07-s3",
           "date": "2027-01-10",
           "kind": "Lungo facile",
-          "distance_km": "13",
-          "description": "Lungo ridotto.",
-          "guidance": "Ritmo conversazionale.",
-          "status": "provisional"
+          "distance_km": "14",
+          "description": "14 km facili, senza finale specifico.",
+          "guidance": "Controllare HR, dislivello, sensazioni e nutrizione; rispettare la struttura.",
+          "status": "provisional",
+          "intervals_workout": "Lungo facile.\n- 14km 6:05-6:40/km Pace"
         }
-      ]
+      ],
+      "target_total_km": 30,
+      "plan_approved": true
     },
     {
       "number": 8,
@@ -422,221 +448,251 @@
       "end": "2027-01-17",
       "phase": "Resistenza specifica",
       "status": "provisional",
-      "note": "",
+      "note": "Progressione specifica approvata dall'utente il 16 dicembre 2026: 36 km su 3 sedute. Struttura indicativa, non orari confermati; aggiornare con Outlook, meteo e recupero prima dell'esecuzione.",
       "sessions": [
         {
           "id": "bologna27-w08-s1",
           "date": "2027-01-12",
-          "kind": "Medio prolungato",
-          "distance_km": "10",
-          "description": "2×18 minuti di medio controllato.",
-          "guidance": "Recupero facile tra i blocchi.",
-          "status": "provisional"
+          "kind": "Tempo run continuo 7 km",
+          "distance_km": "11",
+          "description": "2 km riscaldamento + 7 km continui a 5:25-5:30/km + 2 km defaticamento. Primo test di tenuta specifica.",
+          "guidance": "Qualità programmata, RPE e recupero prima del ritmo.",
+          "status": "provisional",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nTempo\n- 7km 5:25-5:30/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace"
         },
         {
           "id": "bologna27-w08-s2",
           "date": "2027-01-15",
-          "kind": "Facile",
+          "kind": "Fondo facile",
           "distance_km": "8",
-          "description": "Corsa facile.",
-          "guidance": "Sforzo 3–4/10.",
-          "status": "provisional"
+          "description": "8 km facili, attenzione a partita pallavolo serale del 15/1.",
+          "guidance": "Sforzo conversazionale, sacrificabile se impegni/affaticamento.",
+          "status": "provisional",
+          "intervals_workout": "Facile.\n- 8km 6:10-6:40/km Pace"
         },
         {
           "id": "bologna27-w08-s3",
           "date": "2027-01-17",
-          "kind": "Lungo facile",
+          "kind": "Lungo facile con finale moderato",
           "distance_km": "17",
-          "description": "Fondo regolare.",
-          "guidance": "Carboidrati e idratazione da provare.",
-          "status": "provisional"
+          "description": "17 km: 13 facili + ultimi 4 moderati (non a ritmo gara) soltanto se recuperato.",
+          "guidance": "Controllare HR, dislivello, sensazioni e nutrizione; rispettare la struttura.",
+          "status": "provisional",
+          "intervals_workout": "Easy\n- 13km 6:05-6:35/km Pace\n\nModerate, only if recovered\n- 4km 5:45-5:55/km Pace"
         }
-      ]
+      ],
+      "target_total_km": 36,
+      "plan_approved": true
     },
     {
       "number": 9,
       "start": "2027-01-18",
       "end": "2027-01-24",
-      "phase": "Scarico / agenda",
+      "phase": "Resistenza specifica",
       "status": "provisional",
-      "note": "Settimana lavorativa impegnativa e pallavolo il 19 gennaio: mantenere flessibilità.",
+      "note": "Progressione specifica approvata dall'utente il 16 dicembre 2026: 38 km su 3 sedute. Struttura indicativa, non orari confermati; aggiornare con Outlook, meteo e recupero prima dell'esecuzione.",
       "sessions": [
         {
           "id": "bologna27-w09-s1",
           "date": "2027-01-19",
-          "kind": "Controllato",
-          "distance_km": "9",
-          "description": "Seduta moderata, evitare carico elevato.",
-          "guidance": "Adattare alla settimana lavorativa.",
-          "status": "provisional"
+          "kind": "4 × 2 km a ritmo gara",
+          "distance_km": "12",
+          "description": "2 km riscaldamento + 4 × 2 km a 5:20-5:25/km, 2 minuti jogging fra le prove + defaticamento fino a ~12 km. Controllare calendario lezioni e pallavolo serale.",
+          "guidance": "Qualità programmata, RPE e recupero prima del ritmo.",
+          "status": "provisional",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nMain set\n- 2km 5:20-5:25/km Pace\n- 2m 6:25-7:05/km Pace\n- 2km 5:20-5:25/km Pace\n- 2m 6:25-7:05/km Pace\n- 2km 5:20-5:25/km Pace\n- 2m 6:25-7:05/km Pace\n- 2km 5:20-5:25/km Pace\n\nCooldown\n- 1.5km 6:15-6:45/km Pace"
         },
         {
           "id": "bologna27-w09-s2",
           "date": "2027-01-22",
-          "kind": "Facile",
-          "distance_km": "7",
-          "description": "Corsa facile.",
-          "guidance": "Sforzo 3–4/10.",
-          "status": "provisional"
+          "kind": "Fondo facile",
+          "distance_km": "8",
+          "description": "8 km facili dopo l'esame della mattina, da adattare agli impegni.",
+          "guidance": "Sforzo conversazionale, sacrificabile se impegni/affaticamento.",
+          "status": "provisional",
+          "intervals_workout": "Facile.\n- 8km 6:10-6:40/km Pace"
         },
         {
           "id": "bologna27-w09-s3",
           "date": "2027-01-24",
-          "kind": "Lungo facile",
-          "distance_km": "14",
-          "description": "Lungo ridotto.",
-          "guidance": "Recupero prioritario.",
-          "status": "provisional"
+          "kind": "Lungo aerobico",
+          "distance_km": "18",
+          "description": "18 km facili, senza progressione: il carico specifico è già nella seduta di qualità.",
+          "guidance": "Controllare HR, dislivello, sensazioni e nutrizione; rispettare la struttura.",
+          "status": "provisional",
+          "intervals_workout": "Lungo aerobico senza progressione.\n- 18km 6:05-6:40/km Pace"
         }
-      ]
+      ],
+      "target_total_km": 38,
+      "plan_approved": true
     },
     {
       "number": 10,
       "start": "2027-01-25",
       "end": "2027-01-31",
-      "phase": "Specifico",
+      "phase": "Lungo specifico",
       "status": "provisional",
-      "note": "",
+      "note": "Progressione specifica approvata dall'utente il 16 dicembre 2026: 37 km su 3 sedute. Struttura indicativa, non orari confermati; aggiornare con Outlook, meteo e recupero prima dell'esecuzione.",
       "sessions": [
         {
           "id": "bologna27-w10-s1",
           "date": "2027-01-26",
-          "kind": "Ripetute lunghe",
-          "distance_km": "11",
-          "description": "3×2 km intorno a 5′30″–5′35″/km, solo se i test lo confermano.",
-          "guidance": "Recuperi facili, riscaldamento e defaticamento.",
-          "status": "provisional"
+          "kind": "Medio continuo controllato 5 km",
+          "distance_km": "10",
+          "description": "2 km riscaldamento + 5 km a 5:30-5:35/km, non tirare + 3 km defaticamento.",
+          "guidance": "Qualità programmata, RPE e recupero prima del ritmo.",
+          "status": "provisional",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nControlled\n- 5km 5:30-5:35/km Pace\n\nCooldown\n- 3km 6:15-6:45/km Pace"
         },
         {
           "id": "bologna27-w10-s2",
           "date": "2027-01-29",
-          "kind": "Facile",
-          "distance_km": "8",
-          "description": "Corsa facile.",
-          "guidance": "Ridurre se pallavolo intensa.",
-          "status": "provisional"
+          "kind": "Fondo facile",
+          "distance_km": "9",
+          "description": "9 km facili; possibile pallavolo venerdì sera, verificare recupero prima di domenica.",
+          "guidance": "Sforzo conversazionale, sacrificabile se impegni/affaticamento.",
+          "status": "provisional",
+          "intervals_workout": "Facile.\n- 9km 6:10-6:40/km Pace"
         },
         {
           "id": "bologna27-w10-s3",
           "date": "2027-01-31",
-          "kind": "Lungo progressivo",
+          "kind": "Lungo 18 km con 6 km a ritmo gara",
           "distance_km": "18",
-          "description": "Ultimi 4 km progressivi.",
-          "guidance": "Da adattare al recupero.",
-          "status": "provisional"
+          "description": "18 km: 7 facili + 6 km a 5:20-5:25/km + 5 facili. Verificare catechismo domenica alle 11:15 (orario locale), partire presto.",
+          "guidance": "Controllare HR, dislivello, sensazioni e nutrizione; rispettare la struttura.",
+          "status": "provisional",
+          "intervals_workout": "Easy\n- 7km 6:05-6:40/km Pace\n\nRace pace\n- 6km 5:20-5:25/km Pace\n\nCooldown\n- 5km 6:10-6:40/km Pace"
         }
-      ]
+      ],
+      "target_total_km": 37,
+      "plan_approved": true
     },
     {
       "number": 11,
       "start": "2027-02-01",
       "end": "2027-02-07",
-      "phase": "Specifico",
+      "phase": "Scarico di assimilazione",
       "status": "provisional",
-      "note": "",
+      "note": "Progressione specifica approvata dall'utente il 16 dicembre 2026: 32 km su 3 sedute. Struttura indicativa, non orari confermati; aggiornare con Outlook, meteo e recupero prima dell'esecuzione.",
       "sessions": [
         {
           "id": "bologna27-w11-s1",
           "date": "2027-02-02",
-          "kind": "Ripetute lunghe",
+          "kind": "Medio continuo 6 km",
           "distance_km": "10",
-          "description": "2×3 km intorno a 5′30″–5′35″/km, se sostenibile.",
-          "guidance": "Riscaldamento e defaticamento.",
-          "status": "provisional"
+          "description": "2 km riscaldamento + 6 km a 5:30-5:40/km a RPE controllato + 2 km defaticamento.",
+          "guidance": "Qualità programmata, RPE e recupero prima del ritmo.",
+          "status": "provisional",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nControlled\n- 6km 5:30-5:40/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace"
         },
         {
           "id": "bologna27-w11-s2",
           "date": "2027-02-05",
-          "kind": "Facile",
-          "distance_km": "8",
-          "description": "Corsa facile.",
-          "guidance": "Pallavolo prevista la sera: eventualmente accorciare.",
-          "status": "provisional"
+          "kind": "Fondo facile",
+          "distance_km": "7",
+          "description": "7 km facili, possibile pallavolo venerdì sera.",
+          "guidance": "Sforzo conversazionale, sacrificabile se impegni/affaticamento.",
+          "status": "provisional",
+          "intervals_workout": "Facile.\n- 7km 6:10-6:40/km Pace"
         },
         {
           "id": "bologna27-w11-s3",
           "date": "2027-02-07",
           "kind": "Lungo facile",
-          "distance_km": "18",
-          "description": "Lungo aerobico.",
-          "guidance": "Provare rifornimento e scarpe gara.",
-          "status": "provisional"
+          "distance_km": "15",
+          "description": "15 km facili, nessun tratto specifico.",
+          "guidance": "Controllare HR, dislivello, sensazioni e nutrizione; rispettare la struttura.",
+          "status": "provisional",
+          "intervals_workout": "Lungo facile.\n- 15km 6:05-6:40/km Pace"
         }
-      ]
+      ],
+      "target_total_km": 32,
+      "plan_approved": true
     },
     {
       "number": 12,
       "start": "2027-02-08",
       "end": "2027-02-14",
-      "phase": "Scarico",
+      "phase": "Picco tempo run specifico",
       "status": "provisional",
-      "note": "",
+      "note": "Progressione specifica approvata dall'utente il 16 dicembre 2026: 40 km su 3 sedute. Struttura indicativa, non orari confermati; aggiornare con Outlook, meteo e recupero prima dell'esecuzione.",
       "sessions": [
         {
           "id": "bologna27-w12-s1",
           "date": "2027-02-09",
-          "kind": "Medio controllato",
-          "distance_km": "9",
-          "description": "25 minuti di medio.",
-          "guidance": "Non massimale.",
-          "status": "provisional"
+          "kind": "Tempo run 2 × 5 km a ritmo gara",
+          "distance_km": "14",
+          "description": "1.5 km riscaldamento + 5 km a RG + 1 km jogging + 5 km a RG + 1.5 km defaticamento. Ripreso dal piano dell'amico; eseguire solo se preparazione assimilata.",
+          "guidance": "Qualità programmata, RPE e recupero prima del ritmo.",
+          "status": "provisional",
+          "intervals_workout": "Warmup\n- 1.5km 6:10-6:35/km Pace\n\nRace pace\n- 5km 5:20-5:25/km Pace\n- 1km 6:25-7:00/km Pace\n- 5km 5:20-5:25/km Pace\n\nCooldown\n- 1.5km 6:15-6:45/km Pace"
         },
         {
           "id": "bologna27-w12-s2",
           "date": "2027-02-12",
-          "kind": "Facile",
-          "distance_km": "7",
-          "description": "Corsa facile.",
-          "guidance": "Sforzo 3–4/10.",
-          "status": "provisional"
+          "kind": "Fondo facile",
+          "distance_km": "8",
+          "description": "8 km facili. Workshop ADEIMF 10:30–16:00 il 12/2 e partita in serata; da ripianificare operativamente.",
+          "guidance": "Sforzo conversazionale, sacrificabile se impegni/affaticamento.",
+          "status": "provisional",
+          "intervals_workout": "Facile.\n- 8km 6:10-6:40/km Pace"
         },
         {
           "id": "bologna27-w12-s3",
           "date": "2027-02-14",
-          "kind": "Lungo facile",
-          "distance_km": "15",
-          "description": "Riduzione del carico.",
-          "guidance": "Adattare agli impegni familiari.",
-          "status": "provisional"
+          "kind": "Lungo aerobico",
+          "distance_km": "18",
+          "description": "18 km aerobici interamente facili; nessun altro carico specifico nella settimana.",
+          "guidance": "Controllare HR, dislivello, sensazioni e nutrizione; rispettare la struttura.",
+          "status": "provisional",
+          "intervals_workout": "Lungo interamente facile.\n- 18km 6:05-6:40/km Pace"
         }
-      ]
+      ],
+      "target_total_km": 40,
+      "plan_approved": true
     },
     {
       "number": 13,
       "start": "2027-02-15",
       "end": "2027-02-21",
-      "phase": "Picco specifico",
+      "phase": "Picco durability",
       "status": "provisional",
-      "note": "",
+      "note": "Progressione specifica approvata dall'utente il 16 dicembre 2026: 37 km su 3 sedute. Struttura indicativa, non orari confermati; aggiornare con Outlook, meteo e recupero prima dell'esecuzione.",
       "sessions": [
         {
           "id": "bologna27-w13-s1",
           "date": "2027-02-16",
-          "kind": "Ritmo gara",
-          "distance_km": "11",
-          "description": "2×3 km a ritmo mezza previsto, soltanto se confermato dai test.",
-          "guidance": "Riscaldamento, recuperi e defaticamento.",
-          "status": "provisional"
+          "kind": "Richiamo qualità breve",
+          "distance_km": "10",
+          "description": "Qualità contenuta: 3 km riscaldamento + 3 × 1 km a 5:15-5:20/km con 2 minuti jogging + defaticamento fino a ~10 km.",
+          "guidance": "Qualità programmata, RPE e recupero prima del ritmo.",
+          "status": "provisional",
+          "intervals_workout": "Warmup\n- 3km 6:10-6:35/km Pace\n\nMain set\n- 1km 5:15-5:20/km Pace\n- 2m 6:25-7:05/km Pace\n- 1km 5:15-5:20/km Pace\n- 2m 6:25-7:05/km Pace\n- 1km 5:15-5:20/km Pace\n\nCooldown\n- 3.5km 6:15-6:45/km Pace"
         },
         {
           "id": "bologna27-w13-s2",
           "date": "2027-02-19",
-          "kind": "Facile",
-          "distance_km": "7",
-          "description": "Corsa facile.",
-          "guidance": "Sforzo 3–4/10.",
-          "status": "provisional"
+          "kind": "Fondo facile",
+          "distance_km": "8",
+          "description": "8 km facili; recuperare bene.",
+          "guidance": "Sforzo conversazionale, sacrificabile se impegni/affaticamento.",
+          "status": "provisional",
+          "intervals_workout": "Facile.\n- 8km 6:10-6:40/km Pace"
         },
         {
           "id": "bologna27-w13-s3",
           "date": "2027-02-21",
-          "kind": "Lungo specifico",
-          "distance_km": "19–20",
-          "description": "6–7 km totali vicini al ritmo mezza, frazionati.",
-          "guidance": "Ultimo lungo di maggiore carico.",
-          "status": "provisional"
+          "kind": "Lungo 19 km: 9 + 8 RG + 2",
+          "distance_km": "19",
+          "description": "19 km: 9 km facili + 8 km a ritmo gara 5:20-5:25/km + 2 km defaticamento. Test specifico di durability dopo circa 55 minuti; ridurre il blocco se emergono segnali di fatica.",
+          "guidance": "Controllare HR, dislivello, sensazioni e nutrizione; rispettare la struttura.",
+          "status": "provisional",
+          "intervals_workout": "Easy\n- 9km 6:05-6:40/km Pace\n\nRace pace\n- 8km 5:20-5:25/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace"
         }
-      ]
+      ],
+      "target_total_km": 37,
+      "plan_approved": true
     },
     {
       "number": 14,
@@ -644,36 +700,41 @@
       "end": "2027-02-28",
       "phase": "Taper",
       "status": "provisional",
-      "note": "Pallavolo il 26 febbraio: limitare sollecitazioni per arrivare riposato.",
+      "note": "Progressione specifica approvata dall'utente il 16 dicembre 2026: 28 km su 3 sedute. Struttura indicativa, non orari confermati; aggiornare con Outlook, meteo e recupero prima dell'esecuzione.",
       "sessions": [
         {
           "id": "bologna27-w14-s1",
           "date": "2027-02-23",
-          "kind": "Richiamo ritmo gara",
-          "distance_km": "9",
-          "description": "3×1 km a ritmo mezza, controllo dello sforzo.",
-          "guidance": "Non ricercare la fatica.",
-          "status": "provisional"
+          "kind": "Richiamo 3 × 1 km RG",
+          "distance_km": "8",
+          "description": "2 km riscaldamento + 3 × 1 km a 5:20-5:25/km con recuperi 2 minuti + defaticamento a ~8 km.",
+          "guidance": "Qualità programmata, RPE e recupero prima del ritmo.",
+          "status": "provisional",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nMain set\n- 1km 5:20-5:25/km Pace\n- 2m 6:25-7:05/km Pace\n- 1km 5:20-5:25/km Pace\n- 2m 6:25-7:05/km Pace\n- 1km 5:20-5:25/km Pace\n\nCooldown\n- 2.5km 6:15-6:45/km Pace"
         },
         {
           "id": "bologna27-w14-s2",
           "date": "2027-02-26",
           "kind": "Facile",
-          "distance_km": "7",
-          "description": "Corsa facile o riposo in base a recupero.",
-          "guidance": "Attenzione alla pallavolo serale.",
-          "status": "provisional"
+          "distance_km": "6",
+          "description": "6 km facili, possibile pallavolo serale; ridurre se affaticato.",
+          "guidance": "Sforzo conversazionale, sacrificabile se impegni/affaticamento.",
+          "status": "provisional",
+          "intervals_workout": "Facile.\n- 6km 6:10-6:40/km Pace"
         },
         {
           "id": "bologna27-w14-s3",
           "date": "2027-02-28",
           "kind": "Lungo ridotto",
-          "distance_km": "13–14",
-          "description": "Breve porzione a ritmo gara soltanto se tutto procede bene.",
-          "guidance": "Carico in riduzione.",
-          "status": "provisional"
+          "distance_km": "14",
+          "description": "14 km facili: niente progressione, ultima settimana di taper; verificare catechismo domenica 11:15 locale.",
+          "guidance": "Controllare HR, dislivello, sensazioni e nutrizione; rispettare la struttura.",
+          "status": "provisional",
+          "intervals_workout": "Lungo ridotto, interamente facile.\n- 14km 6:05-6:40/km Pace"
         }
-      ]
+      ],
+      "target_total_km": 28,
+      "plan_approved": true
     },
     {
       "number": 15,
@@ -681,36 +742,41 @@
       "end": "2027-03-07",
       "phase": "Gara",
       "status": "provisional",
-      "note": "Evitare la partita di pallavolo del 5 marzo, due giorni prima della mezza.",
+      "note": "Progressione specifica approvata dall'utente il 16 dicembre 2026: 31 km su 3 sedute. Struttura indicativa, non orari confermati; aggiornare con Outlook, meteo e recupero prima dell'esecuzione.",
       "sessions": [
         {
           "id": "bologna27-w15-s1",
           "date": "2027-03-02",
-          "kind": "Richiamo",
-          "distance_km": "7",
-          "description": "Brevi tratti a ritmo gara, senza accumulare fatica.",
-          "guidance": "Seduta breve.",
-          "status": "provisional"
+          "kind": "Richiamo leggero",
+          "distance_km": "6",
+          "description": "6 km facili con pochi tratti brevi e controllati a ritmo gara. Nessun accumulo di fatica.",
+          "guidance": "Qualità programmata, RPE e recupero prima del ritmo.",
+          "status": "provisional",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nRace pace reminder\n- 2km 5:20-5:25/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace"
         },
         {
           "id": "bologna27-w15-s2",
           "date": "2027-03-05",
-          "kind": "Facile / facoltativo",
-          "distance_km": "4–5",
-          "description": "Attivazione leggera oppure riposo.",
-          "guidance": "Niente pallavolo intensa.",
-          "status": "provisional"
+          "kind": "Facile facoltativa",
+          "distance_km": "4 (facoltativi)",
+          "description": "4 km molto facili, o meglio riposo se c'è pallavolo serale; evitare carichi muscolari nel weekend gara.",
+          "guidance": "Sforzo conversazionale, sacrificabile se impegni/affaticamento.",
+          "status": "provisional",
+          "intervals_workout": "Facoltativa, riposo se partita pallavolo.\n- 4km 6:15-6:50/km Pace"
         },
         {
           "id": "bologna27-w15-s3",
           "date": "2027-03-07",
           "kind": "Mezza maratona di Bologna",
           "distance_km": "21,0975",
-          "description": "Gara: gestire il ritmo nei primi chilometri e valutare lo sforzo dopo il quindicesimo.",
-          "guidance": "Obiettivo provvisorio 1h54′–1h56′.",
-          "status": "provisional"
+          "description": "21.0975 km, gara; strategia di ritmo da definire con test e condizioni.",
+          "guidance": "Controllare HR, dislivello, sensazioni e nutrizione; rispettare la struttura.",
+          "status": "provisional",
+          "intervals_workout": "Mezza maratona, ritmo solo dopo conferma dei test.\n- 21.0975km 5:20-5:25/km Pace"
         }
-      ]
+      ],
+      "target_total_km": 31,
+      "plan_approved": true
     }
   ]
 }

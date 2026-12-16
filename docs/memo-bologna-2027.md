@@ -134,3 +134,15 @@ Rianalisi della traccia `data/tracks/21248959760.json` (confini dei segmenti app
 **Principio di durability:** costruire tenuta attraverso tempo run progressivamente prolungati (5→6→7→8–10 km specifici), lunghi aerobici da 14→18 km e lunghi con ritmi specifici *quando già affaticati* (18 km con 6 RG, 19 km con 8 RG). Non equiparare FC durante brevi ripetute con capacità di sostenere RG per 21 km. Alternare settimane in cui qualità domina e settimane in cui il lungo è specifico. Contare pallavolo e tennis come carico muscolare: tre corse non sempre realizzabili, nessun recupero di km saltati; la facile è la seduta più sacrificabile.
 
 **Nota tecnica sul documento dell'amico:** il testo originale ha 4 sedute (qualità martedì, recupero mercoledì, fondo lento giovedì, lungo specifico nel weekend) e include tempo run continuo 9 km, 2×5 km e lungo 19 km con 9+8RG+2; trasferiamo la struttura e non il volume integrale di 372 km.
+
+
+### Contingency sci di Capodanno — aggiornamento del 16 dicembre 2026
+
+L'utente ha comunicato che **probabilmente sciera' dal 2 al 7 gennaio 2027** e non prevede di poter correre. Il viaggio **non e' ancora certo**. L'escursione sciistica e' comunque un carico muscolare importante per quadricipiti, polpacci e articolazioni: non contare quei giorni come riposo passivo ne' recuperare i km mancati altrove. Il piano operativo e' stato adattato in `data/training-plan.json` mantenendo le settimane W6–W9 *provisional*, senza aggiungere appuntamenti Outlook ne' workout in Intervals.icu.
+
+- **W6, 28 dicembre–3 gennaio:** uscite in anticipo prima dello sci: lun 28 fondo facile 8 km (riducibile), mer 30 tempo run 10 km inclusi 6 km continui specifici (solo se recuperato), ven 1 gennaio 12 km facili (riducibili), totale pianificato 30 km invece di 34. Cancellata l'ipotesi del lungo 16 km del 3 gennaio in vacanza.
+- **W7, 4–10 gennaio:** 4–7 gennaio nessuna corsa durante sci; ven 8 possibile ripresa 7 km molto facile, dom 10 12–13 km facili solo se ben recuperato, altrimenti meno o riposo. Totale circa 19–20 km invece di 30; nessuna seduta di qualita'.
+- **W8, 11–17 gennaio:** settimana di ripresa 32 km anziche' 36, con tempo run 6 km continui entro 10 km totali solo se ben recuperato, 7 km facili e lungo 15 km interamente facile.
+- **W9, 18–24 gennaio:** struttura iniziale 38 km e 4×2 km circa RG conservata *a titolo provvisorio*: rivalutare e se necessario ridurre in base alla risposta dopo lo sci, per evitare una progressione eccessiva.
+
+L'obiettivo di Bologna 7 marzo e gli allenamenti specifici da fine gennaio/febbraio **non cambiano automaticamente**. Il viaggio e le distanze restano da confermare, poi aggiornare Outlook e Intervals.icu in coerenza con le sedute operative. Il tempo run previsto a meta' gennaio non deve diventare un test massimale dopo una settimana di sci.

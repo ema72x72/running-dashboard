@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan_id": "bologna-half-2027",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-16",
   "source_memo": "docs/memo-bologna-2027.md",
   "title": "Bologna Half Marathon 2027",
   "race": {
@@ -245,12 +245,33 @@
           "distance_km": "8",
           "description": "2 km riscaldamento facile, 20 minuti continui a 5:45-5:55/km in controllo, circa 2.5 km defaticamento facile. Se affaticato da pallavolo lunedi sera: 6-7 km solo facili.",
           "guidance": "RPE 5-6/10, percorso il piu regolare possibile, niente accelerazioni.",
-          "status": "confirmed",
+          "status": "completed",
           "scheduled_time_local": "12:45",
           "scheduled_end_local": "13:40",
           "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nMain set\n- 20m 5:45-5:55/km Pace\n\nCooldown\n- 2.5km 6:15-6:45/km Pace",
           "target_pace_min_km": "5:45–5:55",
-          "schedule_note": "Mercoledi pranzo; pallavolo lunedi 14 sera, martedi recupero."
+          "schedule_note": "Completato 16/12, Strava 21366828346: 8.381 km in movimento 47:27, elapsed 52:51, FC media 140.4, max 159, D+ Strava 59 m. Segmenti ricostruiti (NON lap Garmin): 2 km warmup 6:03/km FC 121; 20min medio 3.867 km a 5:10/km, FC 149 (quarti 5min ~5:11/5:07/5:10/5:13, FC 136/150/154/156); circa 2.51 km cooldown 6:09/km moving, FC 144. Medio MOLTO piu veloce di 5:45-5:55 previsto: carico superiore a settimana di scarico; evitare accelerazione nel lungo domenica. Nel giro interno dei Giardini l'altimetria ha probabile deriva (stessa posizione GPS a 3/4/5/6 km, quota in diminuzione): non interpretare -27m come discesa effettiva. Interruzioni totali ~5m24s prevalentemente nel defaticamento. Sensazioni/RPE non ancora riferiti.",
+          "actual_activity_id": "21366828346",
+          "actual_distance_km": 8.381,
+          "actual_duration_min": 47.45,
+          "actual_elapsed_min": 52.85,
+          "actual_avg_hr": 140.4,
+          "actual_max_hr": 159,
+          "actual_elev_gain_m": 59,
+          "actual_avg_cadence_spm": 169.8,
+          "actual_pace_sec_km": 339.7,
+          "actual_intervals_estimated": [
+            {
+              "block": 1,
+              "duration_min": 20,
+              "distance_km": 3.867,
+              "pace_sec_km": 310.3,
+              "avg_hr": 148.9,
+              "hr_end": 158,
+              "segment_net_elevation_m": -27,
+              "altitude_note": "Il circuito ripetuto presenta altitudine misurata decrescente anche negli stessi punti: probabile deriva altimetrica; non attribuire tutti i -27 m a discesa reale."
+            }
+          ]
         },
         {
           "id": "bologna27-w04-s2",

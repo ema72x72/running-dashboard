@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan_id": "bologna-half-2027",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-20",
   "source_memo": "docs/memo-bologna-2027.md",
   "title": "Bologna Half Marathon 2027",
   "race": {
@@ -301,13 +301,40 @@
           "distance_km": "11–12",
           "description": "11-12 km facili conversazionali; nessuna progressione finale. Preferire terreno regolare.",
           "guidance": "RPE 3-4/10, 6:05-6:35/km indicativo; meteo da ricontrollare, tennis sabato.",
-          "status": "confirmed",
+          "status": "completed",
           "scheduled_time_local": "09:30",
           "scheduled_end_local": "10:55",
           "intervals_workout": "Lungo facile di scarico, nessuna progressione finale.\n- 75m 6:05-6:35/km Pace",
           "target_duration_min": 75,
           "target_pace_min_km": "6:05–6:35",
-          "schedule_note": "Domenica mattina libera in Outlook; verificare meteo sabato. Dopo tennis sabato 19."
+          "schedule_note": "Lungo del 20/12 effettuato: 14.338 km in 87:58 (6:08/km) HR media 128.8, max 148, D+ Strava 65 m, RPE 5/10, Strava 21408074296. Superati i 11–12 km programmati: carico volumetrico maggiore pur con intensità contenuta. GPS verso ovest di Bologna (non Giardini), tratti iniziali in discesa e finali più in salita. Nei km 4–8 6:03/km HR131.5; km8–12 6:07/km HR133.9, sostanziale stabilita cardiaca tenendo conto del percorso. Martedi 22 tempo run 5km previsto soltanto se recuperato; non compensare se stanco.",
+          "actual_activity_id": "21408074296",
+          "actual_distance_km": 14.338,
+          "actual_duration_min": 87.97,
+          "actual_elapsed_min": 90.03,
+          "actual_avg_hr": 128.8,
+          "actual_max_hr": 148,
+          "actual_avg_cadence_spm": 166.8,
+          "actual_elev_gain_m": 65,
+          "actual_pace_sec_km": 368.1,
+          "actual_perceived_exertion": 5,
+          "actual_route_summary": "Itinerario prevalentemente di andata e ritorno verso ovest di Bologna, non circuito dei Giardini: km 0–4 quota netta registrata -60 m, km 4–8 +9 m, km 8–12 -13 m, km 12–14.34 +19 m. Due pause da circa 30 e 92 secondi. Attenzione a rumore altimetrico; D+ Strava 65 m.",
+          "actual_segments_estimated": [
+            {
+              "km_start": 4,
+              "km_end": 8,
+              "pace_sec_km": 363.3,
+              "avg_hr": 131.5,
+              "elevation_net_m": 9.2
+            },
+            {
+              "km_start": 8,
+              "km_end": 12,
+              "pace_sec_km": 367.1,
+              "avg_hr": 133.9,
+              "elevation_net_m": -13
+            }
+          ]
         }
       ]
     },

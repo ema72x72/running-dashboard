@@ -406,7 +406,9 @@
               "net_elevation_m": 5.6
             }
           ],
-          "schedule_note": "22/12 completato secondo il piano Strava 21431566901: 9.013km in 51:23, FC media 143.1 max 157, cad 170, D+ Strava 33m. Ricostruzione dalla distanza GPS (NON lap Garmin): 2km riscaldamento @6:16/km FC129; 5.003km continui in 26:50 @5:22/km, FC media 147.4, split 5:27/5:22/5:22/5:22/5:16 e HR 143/144/147/150/152, RPE da chiedere; 2km defaticamento @5:59/km FC148, piu veloce del prescritto 6:15-6:45. Circuito Giardini ripetuto ~1km, apparente discesa -15m dovuta in parte a deriva altimetrica (coordinate quasi identiche ogni km), non interpretare come 5km tutti in discesa. Primo medio continuo specifico ben eseguito, con lieve anticipo su target 5:25-5:35. Giovedi 24 previsto 7km facile, domenica 27 14km facile. Prima di ritoccare ritmi, considerare RPE reale."
+          "schedule_note": "22/12 completato secondo il piano Strava 21431566901: 9.013km in 51:23, FC media 143.1 max 157, cad 170, D+ Strava 33m. Ricostruzione dalla distanza GPS (NON lap Garmin): 2km riscaldamento @6:16/km FC129; 5.003km continui in 26:50 @5:22/km, FC media 147.4, split 5:27/5:22/5:22/5:22/5:16 e HR 143/144/147/150/152, RPE da chiedere; 2km defaticamento @5:59/km FC148, piu veloce del prescritto 6:15-6:45. Circuito Giardini ripetuto ~1km, apparente discesa -15m dovuta in parte a deriva altimetrica (coordinate quasi identiche ogni km), non interpretare come 5km tutti in discesa. Primo medio continuo specifico ben eseguito, con lieve anticipo su target 5:25-5:35. Giovedi 24 previsto 7km facile, domenica 27 14km facile. Prima di ritoccare ritmi, considerare RPE reale.\nFeedback 22/12: RPE 7/10, non facilissima. Non inferire da questa seduta capacità di correre 21 km a 5:20/km.",
+          "actual_perceived_exertion": 7,
+          "actual_user_feedback": "Il 22 dicembre 2026 l'utente valuta il tempo run di 5 km a 5:22/km come RPE 7/10, 'non facilissima'. Buona seduta specifica ma il ritmo obiettivo 5:20–5:25/km NON e' ancora confortevole su 21.1 km. Evitare di descriverla come facile; ritmo gara resta da validare con durata progressiva."
         },
         {
           "id": "bologna27-w05-s2",
@@ -460,7 +462,7 @@
           "kind": "Tempo run continuo 6 km",
           "distance_km": "10",
           "description": "2 km riscaldamento + 6 km a 5:25–5:30/km + 2 km defaticamento. Solo se recupero dopo il 27/12 adeguato.",
-          "guidance": "RPE 6–7/10, ritmo regolare, non massimale; preservare energie per lo sci.",
+          "guidance": "RPE 6–7/10 come vincolo primario; sulla base del 22/12 (5km a 5:22/km RPE7) non forzare 5:25–5:30/km se fatica supera 7/10 nella prima metà. In caso di fatica dopo lungo 27/12 o prima dello sci, ridurre ritmo o durata.",
           "status": "provisional",
           "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nTempo\n- 6km 5:25-5:30/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace"
         },

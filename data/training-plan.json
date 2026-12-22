@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan_id": "bologna-half-2027",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-22",
   "source_memo": "docs/memo-bologna-2027.md",
   "title": "Bologna Half Marathon 2027",
   "race": {
@@ -354,10 +354,59 @@
           "distance_km": "9",
           "description": "2 km riscaldamento + 5 km continui a 5:25-5:35/km (RPE 6-7) + 2 km defaticamento.",
           "guidance": "Qualità programmata, RPE e recupero prima del ritmo.",
-          "status": "confirmed",
+          "status": "completed",
           "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nTempo\n- 5km 5:25-5:35/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace",
           "scheduled_time_local": "12:45",
-          "scheduled_end_local": "13:50"
+          "scheduled_end_local": "13:50",
+          "actual_activity_id": "21431566901",
+          "actual_distance_km": 9.013,
+          "actual_duration_min": 51.38,
+          "actual_elapsed_min": 51.38,
+          "actual_avg_hr": 143.1,
+          "actual_max_hr": 157,
+          "actual_avg_cadence_spm": 170,
+          "actual_elev_gain_m": 33,
+          "actual_pace_sec_km": 342,
+          "actual_intervals_estimated": [
+            {
+              "name": "warmup 2km",
+              "distance_km": 2,
+              "pace_sec_km": 375.5,
+              "avg_hr": 129.1,
+              "net_elevation_m": -38
+            },
+            {
+              "name": "tempo 5km",
+              "distance_km": 5.003,
+              "pace_sec_km": 321.8,
+              "avg_hr": 147.4,
+              "avg_cadence_spm": 171.6,
+              "net_elevation_m": -15,
+              "split_paces_sec_km": [
+                327,
+                322,
+                322,
+                322,
+                316
+              ],
+              "split_hr_bpm": [
+                143.4,
+                144.4,
+                147.3,
+                150.2,
+                151.6
+              ],
+              "altitude_note": "5 ripetizioni del circuito nei Giardini Margherita con punti GPS quasi coincidenti a distanza di 1km: perdita di quota netta -15m stimata, ma in parte apparente per deriva altimetrica."
+            },
+            {
+              "name": "cooldown 2km",
+              "distance_km": 2.009,
+              "pace_sec_km": 359.4,
+              "avg_hr": 147.7,
+              "net_elevation_m": 5.6
+            }
+          ],
+          "schedule_note": "22/12 completato secondo il piano Strava 21431566901: 9.013km in 51:23, FC media 143.1 max 157, cad 170, D+ Strava 33m. Ricostruzione dalla distanza GPS (NON lap Garmin): 2km riscaldamento @6:16/km FC129; 5.003km continui in 26:50 @5:22/km, FC media 147.4, split 5:27/5:22/5:22/5:22/5:16 e HR 143/144/147/150/152, RPE da chiedere; 2km defaticamento @5:59/km FC148, piu veloce del prescritto 6:15-6:45. Circuito Giardini ripetuto ~1km, apparente discesa -15m dovuta in parte a deriva altimetrica (coordinate quasi identiche ogni km), non interpretare come 5km tutti in discesa. Primo medio continuo specifico ben eseguito, con lieve anticipo su target 5:25-5:35. Giovedi 24 previsto 7km facile, domenica 27 14km facile. Prima di ritoccare ritmi, considerare RPE reale."
         },
         {
           "id": "bologna27-w05-s2",

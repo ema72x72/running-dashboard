@@ -334,7 +334,8 @@
               "avg_hr": 133.9,
               "elevation_net_m": -13
             }
-          ]
+          ],
+          "actual_user_feedback": "Il 20 dicembre l'utente conferma corsa 14,34 km abbastanza tranquilla, coerente con RPE Strava 5/10. Non inferire da soli che il rallentamento finale fosse stanchezza."
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan_id": "bologna-half-2027",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-24",
   "source_memo": "docs/memo-bologna-2027.md",
   "title": "Bologna Half Marathon 2027",
   "race": {
@@ -417,10 +417,50 @@
           "distance_km": "7",
           "description": "7 km facili conversazionali, senza allunghi. Spostata al 24 dicembre per evitare Natale.",
           "guidance": "Sforzo conversazionale, sacrificabile se impegni/affaticamento.",
-          "status": "confirmed",
+          "status": "completed",
           "intervals_workout": "Fondo facile, sforzo conversazionale.\n- 7km 6:05-6:40/km Pace",
           "scheduled_time_local": "09:00",
-          "scheduled_end_local": "09:50"
+          "scheduled_end_local": "09:50",
+          "actual_activity_id": "21455418352",
+          "actual_distance_km": 8.076,
+          "actual_duration_min": 48.17,
+          "actual_elapsed_min": 48.32,
+          "actual_avg_hr": 137.6,
+          "actual_max_hr": 151,
+          "actual_avg_cadence_spm": 168.4,
+          "actual_elev_gain_m": 45,
+          "actual_pace_sec_km": 357.9,
+          "actual_segments_estimated": [
+            {
+              "start_km": 0,
+              "end_km": 2,
+              "pace_sec_km": 349.4,
+              "avg_hr": 137.7,
+              "net_elevation_m": -33.8
+            },
+            {
+              "start_km": 2,
+              "end_km": 4,
+              "pace_sec_km": 352.4,
+              "avg_hr": 137.6,
+              "net_elevation_m": -0.2
+            },
+            {
+              "start_km": 4,
+              "end_km": 6,
+              "pace_sec_km": 363,
+              "avg_hr": 137,
+              "net_elevation_m": -4.2
+            },
+            {
+              "start_km": 6,
+              "end_km": 8.076,
+              "pace_sec_km": 367,
+              "avg_hr": 137.8,
+              "net_elevation_m": 25.2
+            }
+          ],
+          "schedule_note": "24 dicembre corsa svolta e verificata da Strava 21455418352: 8.076 km (1.076 km oltre 7 previsti), 48:10 movimento, FC media 137.6, max 151, cadenza 168.4, D+ Strava 45. GPS: primi 2km prevalentemente in discesa -34m netti, ultimi ~2km in salita +25m netti (36m cumulati). HR media nei gruppi di 2km 137.7/137.6/137.0/137.8, stabilità globale; non confondere rallentamento in salita con fatica. Correre 5:58/km con FC media 138 è aerobico ma forse più veloce di un rigenerante; sensazioni non ancora fornite. Nessuna accelerazione richiesta per il lungo 14km domenica 27."
         },
         {
           "id": "bologna27-w05-s3",

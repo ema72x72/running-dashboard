@@ -559,7 +559,9 @@
               "net_elevation_m": 25.6
             }
           ],
-          "schedule_note": "1 gennaio ripresa dopo pausa 25–31/12: 11.724km in 71:15, 6:05/km, FC media 138.3 max151, cadenza169.4, D+ Strava53m, Strava 21543731900. GPS mostra andata in discesa e ritorno in salita; km0–6 a ~6:01/km FC135, km6–9 ~6:03/km FC141, ultimi 2.7km ~6:16/km FC143 in quota crescente. FC superiore di circa 9bpm a lungo 20/12 a ritmo simile ma non comparabile per percorso, condizioni e recente interruzione. RPE/sintomi residui da raccogliere. Partenza sci 2/1, niente tempo run durante viaggio."
+          "schedule_note": "1 gennaio ripresa dopo pausa 25–31/12: 11.724km in 71:15, 6:05/km, FC media 138.3 max151, cadenza169.4, D+ Strava53m, Strava 21543731900. GPS mostra andata in discesa e ritorno in salita; km0–6 a ~6:01/km FC135, km6–9 ~6:03/km FC141, ultimi 2.7km ~6:16/km FC143 in quota crescente. FC superiore di circa 9bpm a lungo 20/12 a ritmo simile ma non comparabile per percorso, condizioni e recente interruzione. RPE/sintomi residui da raccogliere. Partenza sci 2/1, niente tempo run durante viaggio.",
+          "actual_perceived_exertion": 6,
+          "actual_user_feedback": "RPE 6/10 dichiarato dall'utente per la ripresa del 1 gennaio 2027: sforzo moderato, non completamente facile; carico futuro da calibrare al recupero effettivo."
         }
       ],
       "target_total_km": 11.724,

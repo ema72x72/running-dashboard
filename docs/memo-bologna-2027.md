@@ -146,3 +146,16 @@ L'utente ha comunicato che **probabilmente sciera' dal 2 al 7 gennaio 2027** e n
 - **W9, 18–24 gennaio:** struttura iniziale 38 km e 4×2 km circa RG conservata *a titolo provvisorio*: rivalutare e se necessario ridurre in base alla risposta dopo lo sci, per evitare una progressione eccessiva.
 
 L'obiettivo di Bologna 7 marzo e gli allenamenti specifici da fine gennaio/febbraio **non cambiano automaticamente**. Il viaggio e le distanze restano da confermare, poi aggiornare Outlook e Intervals.icu in coerenza con le sedute operative. Il tempo run previsto a meta' gennaio non deve diventare un test massimale dopo una settimana di sci.
+
+
+### Aggiornamento piano — 1 gennaio 2027
+
+**Nuovo stato dichiarato dall'utente:** nessuna corsa dal 25 al 31 dicembre, rientro oggi 1/1 con circa 11 km, sci in montagna confermato dal **2 al 7 gennaio**, impossibile correre. Preservare la finalita' del piano ambizioso verso Bologna del 7 marzo, non recuperare i km mancati ne' i tempo run saltati. Nel repository pubblico non riportare ulteriori dettagli clinici personali: nei file operativi e' sufficiente indicare una pausa imprevista e un rientro graduale.
+
+**Dati verificati per la corsa 1/1/2027:** Strava **21543731900**, 11,724 km in 71,25 minuti movimento (~6:05/km), FC media 138,3 massima 151, cadenza 169,4, D+ Strava 53m. Traccia verso ovest di Bologna, andamento prima prevalentemente in discesa poi ritorno ondulato e in salita. Suddivisione approssimata: km0–3 ~6:01/km FC134 net -29m, km3–6 ~6:00/km FC136 net -32m, km6–9 ~6:03/km FC141 net +2m, km9–11.724 ~6:16/km FC143 net +26m. FC media ~9 bpm superiore a quella del lungo 20/12 (14,34 km 6:08/km FC129), ma percorso, condizioni, durata e recupero non sono identici: **non inferire da questi soli dati uno stato patologico o recupero completo**. Sentimenti/RPE della corsa 1/1 NON ancora raccolti.
+
+**Stato storico aggiornato:** lungo 27/12 NON svolto, corse facili 28/12 e tempo run 30/12 NON svolti, corsa 1/1 COMPLETATA. Dal 2 al 7 gennaio nessuna seduta di corsa; sci trattato come carico neuromuscolare, non come riposo passivo.
+
+**Prossimi allenamenti operativi, vincolati a recupero adeguato:** venerdi' 8/1 ore 12:30, 5–6 km molto facili **facoltativi**, saltare senza compensare in caso di affaticamento o sintomi importanti; domenica 10/1 ore 09:30, 10–12 km facili soltanto se recuperato dai sei giorni di sci, altrimenti 6–8 km o riposo. Nessuna qualita' in settimana 4–10 gennaio. Inserire entrambi in Outlook con avvertenze; solo W7 e' confermata a livello operativo, Intervals.icu puo' mostrare le sedute ma non obbliga a svolgerle.
+
+**11–17 gennaio, provisional:** ~30 km con 8–9 km contenenti 4 km continui a 5:35–5:45/km RPE 6–7, 7 km facili, 14–15 km di lungo tutto facile; eseguire il medio SOLO se recupero 10/1 adeguato e nessun ritorno sintomi. Successivo lavoro specifico W9 (4×2km/18km) da rivalutare e eventualmente ridurre anziche' recuperare il ritardo. Riferimento gara 5:20–5:25/km rimane aspirazionale e non ancora validato. Prima di tornare a carichi intensi valutare i sintomi e l'andamento nelle 24 ore dopo la corsa; se sintomi sistemici o cardiopolmonari, fermarsi e consultare un medico.

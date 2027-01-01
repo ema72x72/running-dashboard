@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan_id": "bologna-half-2027",
-  "updated_at": "2026-12-24",
+  "updated_at": "2027-01-01",
   "source_memo": "docs/memo-bologna-2027.md",
   "title": "Bologna Half Marathon 2027",
   "race": {
@@ -31,7 +31,8 @@
     "Verificare sempre geometria GPS, altitudine e RPE; la deriva altimetrica è possibile sui giri ripetuti dei Giardini Margherita.",
     "Per allenamenti >90 minuti allenare acqua/carboidrati; nei lunghi specifici verificare strategia rifornimento.",
     "Le sessioni W6–W15 sono il programma di riferimento approvato, ma date, orari e ritmi restano da confermare in base a Outlook e meteo. Non inviarle prematuramente al Garmin.",
-    "VIAGGIO DA CONFERMARE: possibile sci dal 2 al 7 gennaio 2027. W6 redistribuita 28/12, 30/12, 01/01 (30 km anziché 34); W7 niente corsa durante sci, due uscite facili opzionali 8 e 10 gennaio (~20 km anziché 30); W8 rientro 32 km anziché 36; W9 specifica da confermare soltanto dopo recupero. Settimane rimangono provisional finché date e viaggio non sono confermati."
+    "VIAGGIO DA CONFERMARE: possibile sci dal 2 al 7 gennaio 2027. W6 redistribuita 28/12, 30/12, 01/01 (30 km anziché 34); W7 niente corsa durante sci, due uscite facili opzionali 8 e 10 gennaio (~20 km anziché 30); W8 rientro 32 km anziché 36; W9 specifica da confermare soltanto dopo recupero. Settimane rimangono provisional finché date e viaggio non sono confermati.",
+    "Aggiornamento 1 gennaio 2027: pausa di allenamento dal 25 al 31 dicembre, rientro con 11.724km l'1/1. Viaggio sci CONFIRMATO 2–7 gennaio: nessuna corsa. W6 carico effettivo 11.724km, W7 ripresa facoltativa 8/1 e fondo 10/1 condizionati al recupero; W8 moderata e provisional. Nessun recupero di km o tempo run saltati."
   ],
   "weeks": [
     {
@@ -345,7 +346,7 @@
       "end": "2026-12-27",
       "phase": "Costruzione specifica",
       "status": "confirmed",
-      "note": "PRIMA SETTIMANA OPERATIVA. Martedì tempo run 5 km continuo; giovedì facile (vigilia di Natale, calendario libero), domenica 14 km facile. Il 25 dicembre non è programmata corsa. Meteo lungo termine ancora incerto; adeguare se necessario. Dopo 20 minuti a 5:10/km RPE 8 il 16/12, 5 km a 5:25-5:35 è allenamento specifico, non prova massimale.",
+      "note": "Settimana 21–27/12: 22/12 tempo run 9.013km RPE7 e 24/12 corsa 8.076km completati; lungo 27/12 non svolto. Totale circa 17.09km, pausa successiva fino al 1 gennaio. Non recuperare chilometri.",
       "sessions": [
         {
           "id": "bologna27-w05-s1",
@@ -469,10 +470,11 @@
           "distance_km": "14",
           "description": "14 km facili, senza progressione; regolarità di sforzo.",
           "guidance": "Controllare HR, dislivello, sensazioni e nutrizione; rispettare la struttura.",
-          "status": "confirmed",
+          "status": "not_completed",
           "intervals_workout": "Lungo aerobico senza progressione.\n- 14km 6:05-6:40/km Pace",
           "scheduled_time_local": "09:30",
-          "scheduled_end_local": "11:05"
+          "scheduled_end_local": "11:05",
+          "schedule_note": "Lungo del 27/12 NON effettuato. L'utente riferisce di aver sospeso le corse dopo il 24/12 e ripreso soltanto l'1/1/2027. Non recuperare la distanza."
         }
       ],
       "target_total_km": 30,
@@ -482,9 +484,9 @@
       "number": 6,
       "start": "2026-12-28",
       "end": "2027-01-03",
-      "phase": "Adattamento pre-sci",
-      "status": "provisional",
-      "note": "Viaggio SCI PROBABILE dal 2 al 7 gennaio 2027 (non ancora confermato). Anticipate le tre sedute al 28 dicembre (8 km facili), 30 dicembre (tempo run 10 km incl. 6 continui), 1 gennaio (12 km facili; ridurre se stanco). Non concentrare volume né fare il lungo 16 km originariamente previsto il 3 gennaio. Tutte le date operative restano da confermare in Outlook; NON inviare workout Intervals.icu finché settimana non confermata.",
+      "phase": "Ripresa e partenza per lo sci",
+      "status": "confirmed",
+      "note": "Corse 28/12 e 30/12 NON svolte, 1 gennaio completati 11.724 km a ritmo aerobico. L'utente ha riferito un'interruzione degli allenamenti 25–31/12; sci confermato 2–7/1. Zero altre corse in questa settimana. Il target originale da 30 km è annullato, nessun recupero.",
       "sessions": [
         {
           "id": "bologna27-w06-s2",
@@ -493,8 +495,9 @@
           "distance_km": "8",
           "description": "8 km facili conversazionali dopo il lungo del 27 dicembre; se gambe pesanti, ridurre a 5–6 km o riposare.",
           "guidance": "Recupero, RPE 2–3/10; nessuna accelerazione. Prima dello sci 2–7 gennaio.",
-          "status": "provisional",
-          "intervals_workout": "Fondo facile, ridurre se affaticato dopo il 27 dicembre.\n- 8km 6:10-6:45/km Pace"
+          "status": "not_completed",
+          "intervals_workout": "Fondo facile, ridurre se affaticato dopo il 27 dicembre.\n- 8km 6:10-6:45/km Pace",
+          "schedule_note": "Seduta provvisoria 28/12 non effettuata: stop delle corse dopo il 24 dicembre. Non recuperare."
         },
         {
           "id": "bologna27-w06-s1",
@@ -503,95 +506,145 @@
           "distance_km": "10",
           "description": "2 km riscaldamento + 6 km a 5:25–5:30/km + 2 km defaticamento. Solo se recupero dopo il 27/12 adeguato.",
           "guidance": "RPE 6–7/10 come vincolo primario; sulla base del 22/12 (5km a 5:22/km RPE7) non forzare 5:25–5:30/km se fatica supera 7/10 nella prima metà. In caso di fatica dopo lungo 27/12 o prima dello sci, ridurre ritmo o durata.",
-          "status": "provisional",
-          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nTempo\n- 6km 5:25-5:30/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace"
+          "status": "not_completed",
+          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nTempo\n- 6km 5:25-5:30/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace",
+          "schedule_note": "Tempo run del 30/12 non effettuato: pausa dal 24/12 al 1/1. Nessuna seduta di qualità prima dello sci; non concentrare il carico al rientro."
         },
         {
           "id": "bologna27-w06-s3",
           "date": "2027-01-01",
           "kind": "Lungo facile pre-sci",
-          "distance_km": "12",
+          "distance_km": "12 (indicativi)",
           "description": "12 km facili e regolari prima della partenza per lo sci il 2 gennaio. Ridurre a 9–10 km o saltare se affaticato o impegni familiari.",
           "guidance": "Solo aerobico, RPE 3/10; nessuna progressione, lasciare margine muscolare per lo sci.",
-          "status": "provisional",
-          "intervals_workout": "Fondo facile pre-sci, nessuna progressione; accorciare se stanco.\n- 12km 6:10-6:45/km Pace"
+          "status": "completed",
+          "intervals_workout": "Fondo facile pre-sci, nessuna progressione; accorciare se stanco.\n- 12km 6:10-6:45/km Pace",
+          "actual_activity_id": "21543731900",
+          "actual_distance_km": 11.724,
+          "actual_duration_min": 71.25,
+          "actual_elapsed_min": 71.8,
+          "actual_avg_hr": 138.3,
+          "actual_max_hr": 151,
+          "actual_avg_cadence_spm": 169.4,
+          "actual_elev_gain_m": 53,
+          "actual_pace_sec_km": 364.6,
+          "actual_route_summary": "Uscita verso ovest di Bologna, prima metà in prevalenza discendente (km0-6 netti -61m), ritorno più ondulato/in salita (km9-fine netti +26m). Pochi secondi di pausa (~32s) al km10.7; FC aumenta moderatamente fino a 143bpm negli ultimi ~3km.",
+          "actual_segments_estimated": [
+            {
+              "km_start": 0,
+              "km_end": 3,
+              "pace_sec_km": 361.3,
+              "avg_hr": 133.7,
+              "net_elevation_m": -29.4
+            },
+            {
+              "km_start": 3,
+              "km_end": 6,
+              "pace_sec_km": 359.7,
+              "avg_hr": 135.9,
+              "net_elevation_m": -32
+            },
+            {
+              "km_start": 6,
+              "km_end": 9,
+              "pace_sec_km": 363,
+              "avg_hr": 140.6,
+              "net_elevation_m": 1.6
+            },
+            {
+              "km_start": 9,
+              "km_end": 11.724,
+              "pace_sec_km": 375.9,
+              "avg_hr": 143.2,
+              "net_elevation_m": 25.6
+            }
+          ],
+          "schedule_note": "1 gennaio ripresa dopo pausa 25–31/12: 11.724km in 71:15, 6:05/km, FC media 138.3 max151, cadenza169.4, D+ Strava53m, Strava 21543731900. GPS mostra andata in discesa e ritorno in salita; km0–6 a ~6:01/km FC135, km6–9 ~6:03/km FC141, ultimi 2.7km ~6:16/km FC143 in quota crescente. FC superiore di circa 9bpm a lungo 20/12 a ritmo simile ma non comparabile per percorso, condizioni e recente interruzione. RPE/sintomi residui da raccogliere. Partenza sci 2/1, niente tempo run durante viaggio."
         }
       ],
-      "target_total_km": 30,
+      "target_total_km": 11.724,
       "plan_approved": true
     },
     {
       "number": 7,
       "start": "2027-01-04",
       "end": "2027-01-10",
-      "phase": "Sci e ripresa",
-      "status": "provisional",
-      "note": "Dal 2 al 7 gennaio sci PROBABILE, nessuna corsa pianificata dal 4 al 7 gennaio. Lo sci conta come carico neuromuscolare, non come sostituzione km running. Possibili 7 km molto facili venerdì 8 e 12–13 km facili domenica 10 solo se buon recupero. Nessun tempo run nella settimana. Calendario 10/1 pomeriggio occupato (gara U17), mattina libera.",
+      "phase": "Sci e ripresa post-pausa",
+      "status": "confirmed",
+      "note": "Dal 2 al 7 gennaio 2027 viaggio sugli sci confermato: NESSUNA CORSA in quei giorni; carico sci non è riposo passivo. Dopo stop running 25–31/12 e ripresa 11.724km il 1/1: 8/1 5–6 km MOLTO FACILI facoltativi (Outlook ore 12:30), 10/1 10–12 km facili se recuperato (Outlook ore 09:30, nessun conflitto con impegno ore 17). NO tempo run. Due sedute proposte condizionate a completo recupero e assenza di sintomi significativi; saltare, non recuperare. Gli allenamenti condizionati restano visibili su Garmin con nota.",
       "sessions": [
         {
           "id": "bologna27-w07-s2",
           "date": "2027-01-08",
-          "kind": "Ripresa facile post-sci",
-          "distance_km": "7",
-          "description": "7 km facili conversazionali il giorno dopo il rientro previsto dallo sci. Se sci intenso o stanchezza gambe, riposo.",
-          "guidance": "RPE 2–3/10, nessun lavoro di qualità; da ridurre se carico muscolare elevato.",
-          "status": "provisional",
-          "intervals_workout": "Ripresa facile dopo lo sci, saltare se affaticato.\n- 7km 6:15-6:50/km Pace"
+          "kind": "Ripresa molto facile post-sci (facoltativa)",
+          "distance_km": "5–6",
+          "description": "5–6 km molto facili soltanto se completamente recuperato dal viaggio e senza sintomi sistemici o sinusali importanti. Se il 7/1 hai ancora sciato a lungo, valuta riposo completo.",
+          "guidance": "RPE 2–3/10; ritmo conversazionale indicativo 6:20–6:55/km, prima 10–20 min ancora più prudenti; saltare se affaticato.",
+          "status": "confirmed",
+          "intervals_workout": "Post-sci facoltativo: SALTA se affaticato o con sintomi importanti. Sforzo conversazionale.\n- 35m 6:20-6:55/km Pace",
+          "scheduled_time_local": "12:30",
+          "scheduled_end_local": "13:10",
+          "target_duration_min": 35,
+          "target_pace_min_km": "6:20–6:55"
         },
         {
           "id": "bologna27-w07-s3",
           "date": "2027-01-10",
-          "kind": "Fondo facile post-sci",
-          "distance_km": "12–13",
-          "description": "12–13 km facili solo se ben recuperato dopo lo sci; altrimenti 8–10 km facili o riposo. Nessuna progressione.",
-          "guidance": "Verificare rigidità muscolare, sonno e accumulo di fatica da sci; percorso regolare.",
-          "status": "provisional",
-          "intervals_workout": "Fondo facile post-sci, ridurre o saltare se stanco.\n- 12km 6:10-6:45/km Pace"
+          "kind": "Fondo aerobico di rientro",
+          "distance_km": "10–12",
+          "description": "10–12 km facili SOLO se recuperato dai sei giorni di sci, con sintomi risolti o lievi; altrimenti 6–8 km o nessuna corsa. Nessuna progressione e nessun tratto RG.",
+          "guidance": "RPE 3–4/10, ritmo non vincolante 6:10–6:45/km; preferire percorso regolare. Rivalutare se gambe pesanti.",
+          "status": "confirmed",
+          "intervals_workout": "Fondo aerobico di rientro SOLO se in buone condizioni, altrimenti riduci o salta. Nessuna progressione.\n- 65m 6:10-6:45/km Pace",
+          "scheduled_time_local": "09:30",
+          "scheduled_end_local": "10:45",
+          "target_duration_min": 65,
+          "target_pace_min_km": "6:10–6:45"
         }
       ],
-      "target_total_km": 20,
+      "target_total_km": 17,
       "plan_approved": true
     },
     {
       "number": 8,
       "start": "2027-01-11",
       "end": "2027-01-17",
-      "phase": "Rientro progressivo",
+      "phase": "Ricostruzione della continuità",
       "status": "provisional",
-      "note": "Settimana post-sci: carico iniziale ridotto da 36 a 32 km; medio 6 km continui anziché 7, easy 7 km, lungo 15 km senza progressione. Da confermare in base a quanto sciato davvero e risposta muscolare; non eseguire qualità se affaticato.",
+      "note": "11–17 gennaio: settimana indicativa 8–9km con 4km medi a 5:35–5:45 RPE6–7, 7km facili, lungo 14–15km facili. Prima verificare recupero dopo il 10/1 e residui post-interruzione; NO 6 km a ritmo gara finché la ripresa non è stabilizzata. Orari e allenamenti NON ancora confermati; non inviare al Garmin.",
       "sessions": [
         {
           "id": "bologna27-w08-s1",
           "date": "2027-01-12",
-          "kind": "Tempo run rientro, 6 km continui",
-          "distance_km": "10",
-          "description": "2 km riscaldamento + 6 km continui a 5:25–5:35/km + 2 km defaticamento, solo se ripresa dopo sci ben tollerata; in alternativa 8 km facili.",
-          "guidance": "RPE 6–7/10, evitare di forzare se gambe ancora provate dallo sci.",
+          "kind": "Tempo run moderato di riavvio (4 km)",
+          "distance_km": "8–9",
+          "description": "2 km riscaldamento + 4 km continui a 5:35–5:45/km (RPE 6–7/10) + 2 km defaticamento. Solo se corsa del 10/1 ben assimilata, nessuna ricomparsa sintomi. Se affaticato, 7–8 km facili.",
+          "guidance": "Non inseguire 5:20/km né riprendere 6–7 km specifici troppo presto. Percorso quanto più regolare possibile.",
           "status": "provisional",
-          "intervals_workout": "Warmup\n- 2km 6:10-6:35/km Pace\n\nTempo\n- 6km 5:25-5:35/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace"
+          "intervals_workout": "Warmup\n- 2km 6:15-6:40/km Pace\n\nControlled tempo if recovered\n- 4km 5:35-5:45/km Pace\n\nCooldown\n- 2km 6:15-6:45/km Pace"
         },
         {
           "id": "bologna27-w08-s2",
           "date": "2027-01-15",
           "kind": "Fondo facile",
           "distance_km": "7",
-          "description": "7 km facili, dopo ripresa dal periodo di sci; possibile partita di pallavolo nella serata del 15 gennaio.",
+          "description": "7 km facili conversazionali, tennis giovedi e pallavolo venerdi sera; salta se affaticato.",
           "guidance": "Conversazionale, RPE 2–3/10; se pallavolo o fatica elevata, saltare.",
           "status": "provisional",
-          "intervals_workout": "Facile.\n- 7km 6:10-6:45/km Pace"
+          "intervals_workout": "Fondo facile.\n- 7km 6:10-6:45/km Pace"
         },
         {
           "id": "bologna27-w08-s3",
           "date": "2027-01-17",
           "kind": "Lungo aerobico",
-          "distance_km": "15",
-          "description": "15 km facili senza finale moderato; ricostruire il volume di corsa dopo lo sci, scegliere percorso regolare.",
-          "guidance": "RPE 3–4/10, nessuna progressione dopo periodo di sci.",
+          "distance_km": "14–15",
+          "description": "14–15 km facili senza finale specifico, soltanto dopo ripresa regolare dal 2–7 gennaio.",
+          "guidance": "RPE 3–4/10, nessun finale veloce; ridurre se affaticato da sci o pallavolo venerdi.",
           "status": "provisional",
-          "intervals_workout": "Lungo facile di ripresa, nessuna progressione.\n- 15km 6:10-6:40/km Pace"
+          "intervals_workout": "Lungo facile di ripresa.\n- 14km 6:10-6:45/km Pace"
         }
       ],
-      "target_total_km": 32,
+      "target_total_km": 30,
       "plan_approved": true
     },
     {
@@ -600,7 +653,7 @@
       "end": "2027-01-24",
       "phase": "Resistenza specifica",
       "status": "provisional",
-      "note": "Piano specifico originale invariato (38 km, 4×2 km circa RG e lungo 18 km) MA DA RIVALUTARE dopo sci 2–7 gennaio e settimana di rientro 11–17 gennaio. Se la ripresa è faticosa, ridurre a 3×2 km e 16–17 km lunghi. Non recuperare volume perso a inizio gennaio.",
+      "note": "18–24 gennaio programma SPECIFICO DA RIVALUTARE dopo il rientro: il lavoro 4×2km e lungo 18 km originali non vanno eseguiti automaticamente dopo una settimana ridotta. Valutare 3×2km e 16–17km lunghi solo se 10 e 17 gennaio ben recuperati. Il 19/1 giornata di lezioni e pallavolo serale: se necessario spostare qualità al 20/1. Target finale Bologna invariato per ora ma da validare con test successivi.",
       "sessions": [
         {
           "id": "bologna27-w09-s1",
